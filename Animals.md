@@ -1,5 +1,6 @@
 # Animals
 
+
 ## Aboomasaurus
 
 ![Aboomasaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Animals/Aboomasaurus/Aboomasaurus_east.png "Aboomasaurus")
@@ -72,7 +73,6 @@ A genetically engineered relative of the apatosaurus that now produces explosive
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 10 days
@@ -111,7 +111,6 @@ A genetically engineered relative of the apatosaurus that now produces explosive
 
 **Milk value per year:** $4140
 
-
 ### Combat
 
 **Melee DPS:** 3.22 ( 15.17 x 62% / 2.92 )
@@ -133,7 +132,7 @@ The first Allosaurus fossils found were vertebrae, which locals has assumed were
 
 ### Basics
 
-**Market value:** $1470
+**Market value:** $1500
 
 **Flammability:** 70%
 
@@ -149,7 +148,7 @@ The first Allosaurus fossils found were vertebrae, which locals has assumed were
 
 **Max nutrition:** 4
 
-**Move speed:** 5.28 c/s
+**Move speed:** 5.50 c/s
 
 **Trainability:** Advanced
 
@@ -193,8 +192,7 @@ The first Allosaurus fossils found were vertebrae, which locals has assumed were
 
 **Body size:** 4.00
 
-**Swim speed:** 0.91 c/s
-
+**Swim speed:** 0.95 c/s
 
 ### Animal productivity
 
@@ -220,13 +218,11 @@ The first Allosaurus fossils found were vertebrae, which locals has assumed were
 
 **Egg value per year:** $709
 
-
 ### Apparel
 
 **Armor - Sharp:** 20.0%
 
 **Armor - Blunt:** 12.0%
-
 
 ### Combat
 
@@ -267,7 +263,7 @@ The exact function of the neck spikes is still debated, with some proposing they
 
 **Max nutrition:** 4.5
 
-**Move speed:** 3.50 c/s
+**Move speed:** 5.00 c/s
 
 **Trainability:** None
 
@@ -277,7 +273,7 @@ The exact function of the neck spikes is still debated, with some proposing they
 
 **Filth rate:** 20.0
 
-**Carrying capacity:** 304
+**Carrying capacity:** 338
 
 **Pack animal:** No
 
@@ -293,7 +289,7 @@ The exact function of the neck spikes is still debated, with some proposing they
 
 **Minimum comfortable temperature:** -10.0C
 
-**Immunity gain speed:** 97%
+**Immunity gain speed:** 100%
 
 **Life expectancy:** 90
 
@@ -305,16 +301,13 @@ The exact function of the neck spikes is still debated, with some proposing they
 
 **Minimum handling skill:** 2
 
-**Eating speed:** 97%
-
 **Revenge chance on tame fail:** 15%
 
 **Revenge chance on harm:** 25%
 
 **Body size:** 4.50
 
-**Swim speed:** 0.67 c/s
-
+**Swim speed:** 0.95 c/s
 
 ### Animal productivity
 
@@ -342,10 +335,9 @@ The exact function of the neck spikes is still debated, with some proposing they
 
 **Egg value per year:** $620
 
-
 ### Combat
 
-**Melee DPS:** 3.04 ( 15.17 x 58% / 2.92 )
+**Melee DPS:** 3.22 ( 15.17 x 62% / 2.92 )
 
 **Melee armor penetration:** 23%
 
@@ -354,13 +346,13 @@ The exact function of the neck spikes is still debated, with some proposing they
 
 ## Ammonite
 
-![Ammonite](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Ammonite/Ammonite_east.png "Ammonite")
+![Ammonite](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Ammonite/Ammonite_east.png "Ammonite")
 
 Closely related to modern octopus and squids, these prehistoric molluscs had curled shells. Due to how common they were on Earth, they make for excellent index fossils. They had a varied diet, from scavenging off the kills of other animals to predating on smaller fish. They are often predated upon by larger sea life.
 
 ### Basics
 
-**Market value:** $300
+**Market value:** $320
 
 **Flammability:** 70%
 
@@ -380,7 +372,7 @@ Closely related to modern octopus and squids, these prehistoric molluscs had cur
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -422,7 +414,6 @@ Closely related to modern octopus and squids, these prehistoric molluscs had cur
 
 **Swim speed:** 4.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 5 days
@@ -449,10 +440,9 @@ Closely related to modern octopus and squids, these prehistoric molluscs had cur
 
 **Egg value per year:** $624
 
-
 ### Combat
 
-**Melee DPS:** 0.80 ( 3 x 59% / 2.2 )
+**Melee DPS:** 0.85 ( 3 x 62% / 2.2 )
 
 **Melee armor penetration:** 4.5%
 
@@ -461,7 +451,7 @@ Closely related to modern octopus and squids, these prehistoric molluscs had cur
 
 ## Anhanguera
 
-![Anhanguera](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Pterosaur/Anhanguera/AnhangueraSitting_east.png "Anhanguera")
+![Anhanguera](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Pterosaur/Anhanguera/AnhangueraSitting_east.png "Anhanguera")
 
 Anhanguera has a wingspan of almost 15 feet and feeds primarily on fish. Their jaws extend into a broad spoon-shaped rosette near the tip.
 
@@ -469,13 +459,13 @@ Scientific name: Anhanguera blittersdorffi
 
 ### Basics
 
-**Market value:** $760
+**Market value:** $950
 
 **Flammability:** 70%
 
-**Meat amount:** 126
+**Meat amount:** 140
 
-**Leather amount:** 37
+**Leather amount:** 40
 
 **Leather type:** Light dinosaur hide
 
@@ -483,21 +473,19 @@ Scientific name: Anhanguera blittersdorffi
 
 **Toxic environment resistance:** 0%
 
-**Fly speed:** 13.50 c/s
+**Fly speed:** 15.00 c/s
 
-**Max nutrition:** 1.35
-
-**Move speed:** 2.70 c/s
+**Move speed:** 3.00 c/s
 
 **Trainability:** Advanced
 
-**Sex:** Male
+**Sex:** Female
 
-**Growth:** 79%
+**Growth:** 100%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 68
+**Carrying capacity:** 75
 
 **Pack animal:** No
 
@@ -519,7 +507,7 @@ Scientific name: Anhanguera blittersdorffi
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.77
+**Food consumption:** 0.96
 
 **Diet:** Raw meat, corpses, meals, processed foods, kibble
 
@@ -529,10 +517,9 @@ Scientific name: Anhanguera blittersdorffi
 
 **Revenge chance on harm:** 20%
 
-**Body size:** 0.90
+**Body size:** 1.00
 
 **Swim speed:** 5.00 c/s
-
 
 ### Animal productivity
 
@@ -558,12 +545,11 @@ Scientific name: Anhanguera blittersdorffi
 
 **Egg value per year:** $825
 
-
 ### Combat
 
-**Melee DPS:** 0.37 ( 0.48 x 62% / 0.8 )
+**Melee DPS:** 4.65 ( 6 x 62% / 0.8 )
 
-**Melee armor penetration:** 0.72%
+**Melee armor penetration:** 9%
 
 **Melee dodge chance:** 0%
 
@@ -642,7 +628,6 @@ There have been relatively few fossils found of Ankylosaurus compared to other r
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 10 days
@@ -669,7 +654,6 @@ There have been relatively few fossils found of Ankylosaurus compared to other r
 
 **Egg value per year:** $1200
 
-
 ### Apparel
 
 **Armor - Sharp:** 70.0%
@@ -677,7 +661,6 @@ There have been relatively few fossils found of Ankylosaurus compared to other r
 **Armor - Blunt:** 50.0%
 
 **Armor - Heat:** 10.0%
-
 
 ### Combat
 
@@ -690,7 +673,7 @@ There have been relatively few fossils found of Ankylosaurus compared to other r
 
 ## Anomalocaris
 
-![Anomalocaris](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Anomalocaris/Anomalocaris_east.png "Anomalocaris")
+![Anomalocaris](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Anomalocaris/Anomalocaris_east.png "Anomalocaris")
 
 Anomalocaris canadensis.
 
@@ -758,7 +741,6 @@ Anomalocaris canadensis.
 
 **Swim speed:** 14.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 9 days
@@ -783,13 +765,11 @@ Anomalocaris canadensis.
 
 **Egg value per year:** $350
 
-
 ### Apparel
 
 **Armor - Sharp:** 45.0%
 
 **Armor - Blunt:** 45.0%
-
 
 ### Combat
 
@@ -832,7 +812,7 @@ Anteosaurus is named after Antaeus, a half-giant slain by Hercules as one of his
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -874,7 +854,6 @@ Anteosaurus is named after Antaeus, a half-giant slain by Hercules as one of his
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 12 days
@@ -898,7 +877,6 @@ Anteosaurus is named after Antaeus, a half-giant slain by Hercules as one of his
 **Egg market value:** $62
 
 **Egg value per year:** $465
-
 
 ### Combat
 
@@ -983,7 +961,6 @@ Scientific name: Apatosaurus ajax
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 10 days
@@ -1009,7 +986,6 @@ Scientific name: Apatosaurus ajax
 **Egg market value:** $55
 
 **Egg value per year:** $825
-
 
 ### Combat
 
@@ -1052,7 +1028,7 @@ Most of the fossils of Arthropleura found so far have been shed skins, not the w
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -1096,7 +1072,6 @@ Most of the fossils of Arthropleura found so far have been shed skins, not the w
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 7 days
@@ -1122,7 +1097,6 @@ Most of the fossils of Arthropleura found so far have been shed skins, not the w
 **Egg market value:** $35
 
 **Egg value per year:** $3000
-
 
 ### Combat
 
@@ -1207,7 +1181,6 @@ The first specimen was found in a clay pit used for making bricks.
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 12 days
@@ -1232,13 +1205,11 @@ The first specimen was found in a clay pit used for making bricks.
 
 **Egg value per year:** $473
 
-
 ### Apparel
 
 **Armor - Sharp:** 18.0%
 
 **Armor - Blunt:** 10.0%
-
 
 ### Combat
 
@@ -1251,7 +1222,7 @@ The first specimen was found in a clay pit used for making bricks.
 
 ## Belemnite
 
-![Belemnite](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Belemnite/Belemnite_east.png "Belemnite")
+![Belemnite](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Belemnite/Belemnite_east.png "Belemnite")
 
 An Belemnite.
 
@@ -1299,7 +1270,7 @@ An Belemnite.
 
 **Minimum comfortable temperature:** -45.0C
 
-**Immunity gain speed:** 100%
+**Immunity gain speed:** 97%
 
 **Life expectancy:** 15
 
@@ -1318,7 +1289,6 @@ An Belemnite.
 **Body size:** 1.60
 
 **Swim speed:** 4.00 c/s
-
 
 ### Animal productivity
 
@@ -1346,7 +1316,6 @@ An Belemnite.
 
 **Egg value per year:** $446
 
-
 ### Combat
 
 **Melee DPS:** 0.85 ( 3 x 62% / 2.2 )
@@ -1358,7 +1327,7 @@ An Belemnite.
 
 ## Bladecrest
 
-![Bladecrest](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Pterosaur/Bladecrest/BladecrestSitting_east.png "Bladecrest")
+![Bladecrest](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Pterosaur/Bladecrest/BladecrestSitting_east.png "Bladecrest")
 
 Bladecrests are a predator that can be found in the Chromatic Oasis, using their razor shard crests to slash at their prey.
 
@@ -1366,13 +1335,13 @@ Scientific name: Pteranodon ferrumcalvaria
 
 ### Basics
 
-**Market value:** $1050
+**Market value:** $420
 
 **Flammability:** 70%
 
-**Meat amount:** 364
+**Meat amount:** 37
 
-**Leather amount:** 104
+**Leather amount:** 18
 
 **Leather type:** Light dinosaur hide
 
@@ -1380,21 +1349,21 @@ Scientific name: Pteranodon ferrumcalvaria
 
 **Toxic environment resistance:** 0%
 
-**Fly speed:** 20.00 c/s
+**Fly speed:** 10.00 c/s
 
-**Max nutrition:** 2.6
+**Max nutrition:** 1.56
 
-**Move speed:** 3.00 c/s
+**Move speed:** 1.50 c/s
 
 **Trainability:** Advanced
 
-**Sex:** Male
+**Sex:** Female
 
-**Growth:** 100%
+**Growth:** 46%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 195
+**Carrying capacity:** 20
 
 **Pack animal:** No
 
@@ -1416,7 +1385,7 @@ Scientific name: Pteranodon ferrumcalvaria
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 1.28
+**Food consumption:** 0.51
 
 **Diet:** Raw meat, corpses, meals, processed foods, kibble
 
@@ -1426,10 +1395,9 @@ Scientific name: Pteranodon ferrumcalvaria
 
 **Revenge chance on harm:** 60%
 
-**Body size:** 2.60
+**Body size:** 0.26
 
 **Swim speed:** 1.00 c/s
-
 
 ### Animal productivity
 
@@ -1455,12 +1423,11 @@ Scientific name: Pteranodon ferrumcalvaria
 
 **Egg value per year:** $610
 
-
 ### Combat
 
-**Melee DPS:** 9.64 ( 28 x 62% / 1.8 )
+**Melee DPS:** 4.82 ( 14 x 62% / 1.8 )
 
-**Melee armor penetration:** 42%
+**Melee armor penetration:** 21%
 
 **Melee dodge chance:** 0%
 
@@ -1537,7 +1504,6 @@ Engineered for chemical production, the boomasaur was created from the genetic b
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 6.66 days
@@ -1575,7 +1541,6 @@ Engineered for chemical production, the boomasaur was created from the genetic b
 **Milk market value:** $2.30
 
 **Milk value per year:** $2070
-
 
 ### Combat
 
@@ -1618,7 +1583,7 @@ The holotype is remarkably well preserved, and includes not only skin impression
 
 **Trainability:** Intermediate
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -1660,7 +1625,6 @@ The holotype is remarkably well preserved, and includes not only skin impression
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 12 days
@@ -1687,7 +1651,6 @@ The holotype is remarkably well preserved, and includes not only skin impression
 
 **Egg value per year:** $1000
 
-
 ### Apparel
 
 **Armor - Sharp:** 80.0%
@@ -1695,7 +1658,6 @@ The holotype is remarkably well preserved, and includes not only skin impression
 **Armor - Blunt:** 60.0%
 
 **Armor - Heat:** 20.0%
-
 
 ### Combat
 
@@ -1782,7 +1744,6 @@ As with many dinosaurs excavated during the bone wars, the site where Brachiosau
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 15 days
@@ -1809,13 +1770,11 @@ As with many dinosaurs excavated during the bone wars, the site where Brachiosau
 
 **Egg value per year:** $176
 
-
 ### Apparel
 
 **Armor - Sharp:** 10.0%
 
 **Armor - Blunt:** 7.0%
-
 
 ### Combat
 
@@ -1902,7 +1861,6 @@ The name chambered lizard refers to the fact that Camarasaurus has hollow bones 
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 13.5 days
@@ -1929,13 +1887,11 @@ The name chambered lizard refers to the fact that Camarasaurus has hollow bones 
 
 **Egg value per year:** $222
 
-
 ### Apparel
 
 **Armor - Sharp:** 10.0%
 
 **Armor - Blunt:** 7.0%
-
 
 ### Combat
 
@@ -1948,7 +1904,7 @@ The name chambered lizard refers to the fact that Camarasaurus has hollow bones 
 
 ## Cameroceras
 
-![Cameroceras](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Cameroceras/Cameroceras_east.png "Cameroceras")
+![Cameroceras](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Cameroceras/Cameroceras_east.png "Cameroceras")
 
 A gigantic species of cephalopod, once quite common in some areas during the Ordovician period on Earth. It is thought to be largely an ambush predator, lying in wait for its prey rather than actively hunting.
 
@@ -1976,7 +1932,7 @@ Scientific name:Cameroceras trentonense
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -2018,7 +1974,6 @@ Scientific name:Cameroceras trentonense
 
 **Swim speed:** 4.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 10 days
@@ -2042,7 +1997,6 @@ Scientific name:Cameroceras trentonense
 **Egg market value:** $26
 
 **Egg value per year:** $234
-
 
 ### Combat
 
@@ -2085,7 +2039,7 @@ Scientific name: Carcharodontosaurus saharicus (Great white shark lizard of the 
 
 **Trainability:** Advanced
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -2109,7 +2063,7 @@ Scientific name: Carcharodontosaurus saharicus (Great white shark lizard of the 
 
 **Minimum comfortable temperature:** -40.0C
 
-**Immunity gain speed:** 100%
+**Immunity gain speed:** 94%
 
 **Life expectancy:** 20
 
@@ -2128,7 +2082,6 @@ Scientific name: Carcharodontosaurus saharicus (Great white shark lizard of the 
 **Body size:** 5.80
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -2154,13 +2107,11 @@ Scientific name: Carcharodontosaurus saharicus (Great white shark lizard of the 
 
 **Egg value per year:** $405
 
-
 ### Apparel
 
 **Armor - Sharp:** 30.0%
 
 **Armor - Blunt:** 20.0%
-
 
 ### Combat
 
@@ -2203,7 +2154,7 @@ Skin impressions have been found alongside Carnotaurus bones, showing it had a w
 
 **Trainability:** Advanced
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -2245,7 +2196,6 @@ Skin impressions have been found alongside Carnotaurus bones, showing it had a w
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 7 days
@@ -2270,13 +2220,11 @@ Skin impressions have been found alongside Carnotaurus bones, showing it had a w
 
 **Egg value per year:** $1080
 
-
 ### Apparel
 
 **Armor - Sharp:** 18.0%
 
 **Armor - Blunt:** 10.0%
-
 
 ### Combat
 
@@ -2299,13 +2247,13 @@ The name refers to the dinosaur's frill, which has holes in and small spines aro
 
 ### Basics
 
-**Market value:** $210
+**Market value:** $520
 
 **Flammability:** 70%
 
-**Meat amount:** 49
+**Meat amount:** 490
 
-**Leather amount:** 21
+**Leather amount:** 140
 
 **Leather type:** Heavy dinosaur hide
 
@@ -2313,21 +2261,21 @@ The name refers to the dinosaur's frill, which has holes in and small spines aro
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 2.1
+**Max nutrition:** 3.5
 
-**Move speed:** 2.00 c/s
+**Move speed:** 4.00 c/s
 
 **Trainability:** Intermediate
 
 **Sex:** Male
 
-**Growth:** 26%
+**Growth:** 100%
 
 **Filth rate:** 17.0
 
 **Caravan riding speed:** 100%
 
-**Carrying capacity:** 26
+**Carrying capacity:** 262
 
 **Pack animal:** Yes
 
@@ -2349,7 +2297,7 @@ The name refers to the dinosaur's frill, which has holes in and small spines aro
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.45
+**Food consumption:** 1.12
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -2359,10 +2307,9 @@ The name refers to the dinosaur's frill, which has holes in and small spines aro
 
 **Revenge chance on harm:** 25%
 
-**Body size:** 0.35
+**Body size:** 3.50
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -2390,12 +2337,11 @@ The name refers to the dinosaur's frill, which has holes in and small spines aro
 
 **Egg value per year:** $1615
 
-
 ### Combat
 
-**Melee DPS:** 2.74 ( 9.38 x 62% / 2.13 )
+**Melee DPS:** 5.47 ( 18.75 x 62% / 2.13 )
 
-**Melee armor penetration:** 14%
+**Melee armor penetration:** 28%
 
 **Melee dodge chance:** 0%
 
@@ -2412,13 +2358,13 @@ Because the most obvious feature of ceratopsians is their frills, which change o
 
 ### Basics
 
-**Market value:** $210
+**Market value:** $520
 
 **Flammability:** 70%
 
-**Meat amount:** 45
+**Meat amount:** 448
 
-**Leather amount:** 20
+**Leather amount:** 128
 
 **Leather type:** Heavy dinosaur hide
 
@@ -2426,21 +2372,21 @@ Because the most obvious feature of ceratopsians is their frills, which change o
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 1.92
+**Max nutrition:** 3.2
 
-**Move speed:** 1.63 c/s
+**Move speed:** 3.25 c/s
 
 **Trainability:** Intermediate
 
 **Sex:** Female
 
-**Growth:** 30%
+**Growth:** 100%
 
 **Filth rate:** 18.0
 
 **Caravan riding speed:** 100%
 
-**Carrying capacity:** 24
+**Carrying capacity:** 240
 
 **Pack animal:** Yes
 
@@ -2462,7 +2408,7 @@ Because the most obvious feature of ceratopsians is their frills, which change o
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.58
+**Food consumption:** 1.44
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -2472,10 +2418,9 @@ Because the most obvious feature of ceratopsians is their frills, which change o
 
 **Revenge chance on harm:** 25%
 
-**Body size:** 0.32
+**Body size:** 3.20
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -2503,12 +2448,11 @@ Because the most obvious feature of ceratopsians is their frills, which change o
 
 **Egg value per year:** $1313
 
-
 ### Combat
 
-**Melee DPS:** 2.74 ( 9.38 x 62% / 2.13 )
+**Melee DPS:** 5.47 ( 18.75 x 62% / 2.13 )
 
-**Melee armor penetration:** 14%
+**Melee armor penetration:** 28%
 
 **Melee dodge chance:** 0%
 
@@ -2583,7 +2527,6 @@ Chlorosaurus are carnivorous genetically engineered dinosaurs related to the dil
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 11 days
@@ -2607,7 +2550,6 @@ Chlorosaurus are carnivorous genetically engineered dinosaurs related to the dil
 **Egg market value:** $52
 
 **Egg value per year:** $709
-
 
 ### Combat
 
@@ -2646,7 +2588,7 @@ For some glitterworld artists, animals are merely another canvas. It's unclear w
 
 **Trainability:** Intermediate
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -2688,7 +2630,6 @@ For some glitterworld artists, animals are merely another canvas. It's unclear w
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 10 days
@@ -2713,7 +2654,6 @@ For some glitterworld artists, animals are merely another canvas. It's unclear w
 
 **Egg value per year:** $1800
 
-
 ### Apparel
 
 **Armor - Sharp:** 70.0%
@@ -2721,7 +2661,6 @@ For some glitterworld artists, animals are merely another canvas. It's unclear w
 **Armor - Blunt:** 50.0%
 
 **Armor - Heat:** 10.0%
-
 
 ### Combat
 
@@ -2744,13 +2683,13 @@ The thagomizer is only known from disarticulated fossils, but has been described
 
 ### Basics
 
-**Market value:** $570
+**Market value:** $230
 
 **Flammability:** 70%
 
-**Meat amount:** 392
+**Meat amount:** 39
 
-**Leather amount:** 112
+**Leather amount:** 19
 
 **Leather type:** Medium dinosaur hide
 
@@ -2758,19 +2697,19 @@ The thagomizer is only known from disarticulated fossils, but has been described
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 2.8
+**Max nutrition:** 1.68
 
-**Move speed:** 5.40 c/s
+**Move speed:** 2.70 c/s
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
-**Growth:** 100%
+**Growth:** 31%
 
 **Filth rate:** 14.0
 
-**Carrying capacity:** 210
+**Carrying capacity:** 21
 
 **Pack animal:** No
 
@@ -2794,7 +2733,7 @@ The thagomizer is only known from disarticulated fossils, but has been described
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.88
+**Food consumption:** 0.35
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -2804,10 +2743,9 @@ The thagomizer is only known from disarticulated fossils, but has been described
 
 **Revenge chance on harm:** 35%
 
-**Body size:** 2.80
+**Body size:** 0.28
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -2835,19 +2773,18 @@ The thagomizer is only known from disarticulated fossils, but has been described
 
 **Egg value per year:** $825
 
-
 ### Combat
 
-**Melee DPS:** 3.23 ( 10.75 x 62% / 2.06 )
+**Melee DPS:** 1.62 ( 5.38 x 62% / 2.06 )
 
-**Melee armor penetration:** 16%
+**Melee armor penetration:** 8.1%
 
 **Melee dodge chance:** 0%
 
 
 ## Coelacanth
 
-![Coelacanth](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Coelacanth/Coelacanth_east.png "Coelacanth")
+![Coelacanth](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Coelacanth/Coelacanth_east.png "Coelacanth")
 
 A large omnivore fish, found in warm waters.
 
@@ -2913,7 +2850,6 @@ A large omnivore fish, found in warm waters.
 
 **Swim speed:** 5.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 5 days
@@ -2940,7 +2876,6 @@ A large omnivore fish, found in warm waters.
 
 **Egg value per year:** $672
 
-
 ### Combat
 
 **Melee DPS:** 4.65 ( 18.75 x 62% / 2.5 )
@@ -2948,7 +2883,6 @@ A large omnivore fish, found in warm waters.
 **Melee armor penetration:** 28%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -3029,7 +2963,6 @@ The discovery of Compsognathus changed how people viewed dinosaurs, no longer th
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 4.5 days
@@ -3054,7 +2987,6 @@ The discovery of Compsognathus changed how people viewed dinosaurs, no longer th
 
 **Egg value per year:** $900
 
-
 ### Combat
 
 **Melee DPS:** 2.90 ( 8.55 x 62% / 1.83 )
@@ -3062,7 +2994,6 @@ The discovery of Compsognathus changed how people viewed dinosaurs, no longer th
 **Melee armor penetration:** 13%
 
 **Melee dodge chance:** 10%
-
 
 ### Social
 
@@ -3101,7 +3032,7 @@ They were initially assumed to be aquatic, because the first fossil had been a c
 
 **Trainability:** Intermediate
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -3145,7 +3076,6 @@ They were initially assumed to be aquatic, because the first fossil had been a c
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 7 days
@@ -3172,7 +3102,6 @@ They were initially assumed to be aquatic, because the first fossil had been a c
 
 **Egg value per year:** $990
 
-
 ### Combat
 
 **Melee DPS:** 2.52 ( 8.13 x 62% / 2 )
@@ -3184,7 +3113,7 @@ They were initially assumed to be aquatic, because the first fossil had been a c
 
 ## Cryodrakon
 
-![Cryodrakon](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Pterosaur/Cryodrakon/CryodrakonSitting_east.png "Cryodrakon")
+![Cryodrakon](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Pterosaur/Cryodrakon/CryodrakonSitting_east.png "Cryodrakon")
 
 .
 
@@ -3192,13 +3121,13 @@ Scientific name: Cryodrakon boreas
 
 ### Basics
 
-**Market value:** $380
+**Market value:** $760
 
 **Flammability:** 70%
 
-**Meat amount:** 53
+**Meat amount:** 479
 
-**Leather amount:** 22
+**Leather amount:** 137
 
 **Leather type:** Downy hide
 
@@ -3206,21 +3135,21 @@ Scientific name: Cryodrakon boreas
 
 **Toxic environment resistance:** 0%
 
-**Fly speed:** 10.00 c/s
+**Fly speed:** 18.00 c/s
 
-**Max nutrition:** 2.28
+**Max nutrition:** 5.13
 
-**Move speed:** 1.50 c/s
+**Move speed:** 2.70 c/s
 
 **Trainability:** Advanced
 
 **Sex:** Male
 
-**Growth:** 20%
+**Growth:** 80%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 28
+**Carrying capacity:** 256
 
 **Pack animal:** No
 
@@ -3242,7 +3171,7 @@ Scientific name: Cryodrakon boreas
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.51
+**Food consumption:** 1.02
 
 **Diet:** Raw meat, corpses, meals, processed foods, kibble
 
@@ -3252,10 +3181,9 @@ Scientific name: Cryodrakon boreas
 
 **Revenge chance on harm:** 40%
 
-**Body size:** 0.38
+**Body size:** 3.42
 
 **Swim speed:** 1.00 c/s
-
 
 ### Animal productivity
 
@@ -3281,12 +3209,11 @@ Scientific name: Cryodrakon boreas
 
 **Egg value per year:** $610
 
-
 ### Combat
 
-**Melee DPS:** 4.13 ( 10 x 62% / 1.5 )
+**Melee DPS:** 6.61 ( 16 x 62% / 1.5 )
 
-**Melee armor penetration:** 15%
+**Melee armor penetration:** 24%
 
 **Melee dodge chance:** 0%
 
@@ -3299,13 +3226,13 @@ Its long fingers are equipped with three large curved claws, but it is the sickl
 
 ### Basics
 
-**Market value:** $180
+**Market value:** $340
 
 **Flammability:** 70%
 
-**Meat amount:** 26
+**Meat amount:** 105
 
-**Leather amount:** 15
+**Leather amount:** 33
 
 **Leather type:** Downy hide
 
@@ -3313,19 +3240,19 @@ Its long fingers are equipped with three large curved claws, but it is the sickl
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 0.9
+**Max nutrition:** 1.13
 
-**Move speed:** 3.00 c/s
+**Move speed:** 5.40 c/s
 
 **Trainability:** Advanced
 
-**Sex:** Male
+**Sex:** Female
 
-**Growth:** 13%
+**Growth:** 60%
 
 **Filth rate:** 2.0
 
-**Carrying capacity:** 11
+**Carrying capacity:** 56
 
 **Pack animal:** No
 
@@ -3347,7 +3274,7 @@ Its long fingers are equipped with three large curved claws, but it is the sickl
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.29
+**Food consumption:** 0.54
 
 **Diet:** Raw meat, corpses
 
@@ -3357,10 +3284,9 @@ Its long fingers are equipped with three large curved claws, but it is the sickl
 
 **Revenge chance on harm:** 60%
 
-**Body size:** 0.15
+**Body size:** 0.75
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -3398,15 +3324,13 @@ Its long fingers are equipped with three large curved claws, but it is the sickl
 
 **Wool value per year:** $81
 
-
 ### Combat
 
-**Melee DPS:** 3.31 ( 6 x 62% / 1.13 )
+**Melee DPS:** 4.96 ( 9 x 62% / 1.13 )
 
-**Melee armor penetration:** 9%
+**Melee armor penetration:** 13%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -3445,7 +3369,7 @@ The cliffs where Dilophosaurus fossils are found are covered in petroglyphs, and
 
 **Trainability:** Intermediate
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -3487,7 +3411,6 @@ The cliffs where Dilophosaurus fossils are found are covered in petroglyphs, and
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 11 days
@@ -3511,7 +3434,6 @@ The cliffs where Dilophosaurus fossils are found are covered in petroglyphs, and
 **Egg market value:** $55
 
 **Egg value per year:** $750
-
 
 ### Combat
 
@@ -3554,7 +3476,7 @@ The function of the sail is still disputed, but whether influenced by the sail o
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -3596,7 +3518,6 @@ The function of the sail is still disputed, but whether influenced by the sail o
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 8.5 days
@@ -3621,7 +3542,6 @@ The function of the sail is still disputed, but whether influenced by the sail o
 
 **Egg value per year:** $1902
 
-
 ### Combat
 
 **Melee DPS:** 4.13 ( 15 x 62% / 2.25 )
@@ -3633,7 +3553,7 @@ The function of the sail is still disputed, but whether influenced by the sail o
 
 ## Dimorphodon
 
-![Dimorphodon](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Pterosaur/Dimorphodon/DimorphodonSitting_east.png "Dimorphodon")
+![Dimorphodon](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Pterosaur/Dimorphodon/DimorphodonSitting_east.png "Dimorphodon")
 
 Dimorphodon is a small pterosaur with a skull nearly one-third of its total body length. Their skull, however, is surprisingly light since it's virtually just scaffolding. It is able to run along the ground using its wings like legs, much like certain bats. The Dimorphodon hunts small prey.
 
@@ -3641,13 +3561,13 @@ Scientific name: Dimorphodon macronyx
 
 ### Basics
 
-**Market value:** $585
+**Market value:** $730
 
 **Flammability:** 70%
 
-**Meat amount:** 126
+**Meat amount:** 140
 
-**Leather amount:** 37
+**Leather amount:** 40
 
 **Leather type:** Light dinosaur hide
 
@@ -3655,21 +3575,19 @@ Scientific name: Dimorphodon macronyx
 
 **Toxic environment resistance:** 0%
 
-**Fly speed:** 7.00 c/s
+**Fly speed:** 10.00 c/s
 
-**Max nutrition:** 1.35
-
-**Move speed:** 2.70 c/s
+**Move speed:** 3.00 c/s
 
 **Trainability:** Intermediate
 
-**Sex:** Female
+**Sex:** Male
 
-**Growth:** 67%
+**Growth:** 100%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 68
+**Carrying capacity:** 75
 
 **Pack animal:** No
 
@@ -3691,7 +3609,7 @@ Scientific name: Dimorphodon macronyx
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 1.02
+**Food consumption:** 1.28
 
 **Diet:** Raw meat, corpses, meals, processed foods, kibble
 
@@ -3701,10 +3619,9 @@ Scientific name: Dimorphodon macronyx
 
 **Revenge chance on harm:** 20%
 
-**Body size:** 0.90
+**Body size:** 1.00
 
 **Swim speed:** 5.00 c/s
-
 
 ### Animal productivity
 
@@ -3730,12 +3647,11 @@ Scientific name: Dimorphodon macronyx
 
 **Egg value per year:** $1320
 
-
 ### Combat
 
-**Melee DPS:** 0.44 ( 0.64 x 62% / 0.9 )
+**Melee DPS:** 5.51 ( 8 x 62% / 0.9 )
 
-**Melee armor penetration:** 0.96%
+**Melee armor penetration:** 12%
 
 **Melee dodge chance:** 0%
 
@@ -3772,7 +3688,7 @@ Some scientists think that its skull shape acted as a hydrofoil, allowing it to 
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -3814,7 +3730,6 @@ Some scientists think that its skull shape acted as a hydrofoil, allowing it to 
 
 **Swim speed:** 7.50 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 15 days
@@ -3839,7 +3754,6 @@ Some scientists think that its skull shape acted as a hydrofoil, allowing it to 
 
 **Egg value per year:** $900
 
-
 ### Combat
 
 **Melee DPS:** 2.52 ( 8.75 x 62% / 2.15 )
@@ -3861,7 +3775,7 @@ Dryosaurus is one of the few dinosaurs of which fossilised embryos have been fou
 
 ### Basics
 
-**Market value:** $180
+**Market value:** $115
 
 **Flammability:** 70%
 
@@ -3877,7 +3791,7 @@ Dryosaurus is one of the few dinosaurs of which fossilised embryos have been fou
 
 **Max nutrition:** 1.2
 
-**Move speed:** 3.50 c/s
+**Move speed:** 3.22 c/s
 
 **Trainability:** None
 
@@ -3887,7 +3801,7 @@ Dryosaurus is one of the few dinosaurs of which fossilised embryos have been fou
 
 **Filth rate:** 14.0
 
-**Carrying capacity:** 90
+**Carrying capacity:** 86
 
 **Pack animal:** No
 
@@ -3917,14 +3831,15 @@ Dryosaurus is one of the few dinosaurs of which fossilised embryos have been fou
 
 **Minimum handling skill:** 0
 
+**Eating speed:** 76%
+
 **Revenge chance on tame fail:** 0%
 
 **Revenge chance on harm:** 0%
 
 **Body size:** 1.20
 
-**Swim speed:** 0.95 c/s
-
+**Swim speed:** 0.87 c/s
 
 ### Animal productivity
 
@@ -3952,10 +3867,9 @@ Dryosaurus is one of the few dinosaurs of which fossilised embryos have been fou
 
 **Egg value per year:** $345
 
-
 ### Combat
 
-**Melee DPS:** 2.58 ( 6.75 x 62% / 1.63 )
+**Melee DPS:** 2.52 ( 6.75 x 61% / 1.63 )
 
 **Melee armor penetration:** 10%
 
@@ -3964,7 +3878,7 @@ Dryosaurus is one of the few dinosaurs of which fossilised embryos have been fou
 
 ## Dunkleosteus
 
-![Dunkleosteus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Dunkleosteus/DunkleosteusA_east.png "Dunkleosteus")
+![Dunkleosteus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Dunkleosteus/DunkleosteusA_east.png "Dunkleosteus")
 
 A heavily armored fish from the late Devonian period, it lacked normal teeth but instead had tooth “plates.” Despite its large size and armoring, it was hunted by other predators of its time.
 
@@ -3992,7 +3906,7 @@ Scientific name: Dunkleosteus terrelli
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -4034,7 +3948,6 @@ Scientific name: Dunkleosteus terrelli
 
 **Swim speed:** 7.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 8 days
@@ -4059,7 +3972,6 @@ Scientific name: Dunkleosteus terrelli
 
 **Egg value per year:** $525
 
-
 ### Combat
 
 **Melee DPS:** 7.41 ( 27.5 x 62% / 2.3 )
@@ -4067,7 +3979,6 @@ Scientific name: Dunkleosteus terrelli
 **Melee armor penetration:** 41%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -4106,7 +4017,7 @@ The term “duck-billed dinosaur” was originally coined for this species.
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -4152,7 +4063,6 @@ The term “duck-billed dinosaur” was originally coined for this species.
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 7 days
@@ -4179,7 +4089,6 @@ The term “duck-billed dinosaur” was originally coined for this species.
 
 **Egg value per year:** $849
 
-
 ### Combat
 
 **Melee DPS:** 2.60 ( 8.38 x 62% / 2 )
@@ -4191,7 +4100,7 @@ The term “duck-billed dinosaur” was originally coined for this species.
 
 ## Elasmosaurus
 
-![Elasmosaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Elasmosaurus/Elasmosaurus_east.png "Elasmosaurus")
+![Elasmosaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Elasmosaurus/Elasmosaurus_east.png "Elasmosaurus")
 
 Very fast swiming carnivorous hunter which used its long neck to get close to prey without them noticing. A swift flick of the neck could catch them unawares. Its small head limited the size of what it could eat. Scientific name: Elasmosaurus platyurus
 
@@ -4213,17 +4122,17 @@ Very fast swiming carnivorous hunter which used its long neck to get close to pr
 
 **Max nutrition:** 5.5
 
-**Move speed:** 2.10 c/s
+**Move speed:** 3.00 c/s
 
 **Trainability:** Intermediate
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 371
+**Carrying capacity:** 412
 
 **Pack animal:** No
 
@@ -4239,7 +4148,7 @@ Very fast swiming carnivorous hunter which used its long neck to get close to pr
 
 **Minimum comfortable temperature:** -25.0C
 
-**Immunity gain speed:** 97%
+**Immunity gain speed:** 100%
 
 **Life expectancy:** 80
 
@@ -4251,16 +4160,13 @@ Very fast swiming carnivorous hunter which used its long neck to get close to pr
 
 **Minimum handling skill:** 9
 
-**Eating speed:** 97%
-
 **Revenge chance on tame fail:** 85%
 
 **Revenge chance on harm:** 85%
 
 **Body size:** 5.50
 
-**Swim speed:** 6.65 c/s
-
+**Swim speed:** 9.50 c/s
 
 ### Animal productivity
 
@@ -4274,10 +4180,9 @@ Very fast swiming carnivorous hunter which used its long neck to get close to pr
 
 **Meat per day during growth:** 5.13
 
-
 ### Combat
 
-**Melee DPS:** 8.03 ( 27.5 x 58% / 2 )
+**Melee DPS:** 8.53 ( 27.5 x 62% / 2 )
 
 **Melee armor penetration:** 41%
 
@@ -4286,7 +4191,7 @@ Very fast swiming carnivorous hunter which used its long neck to get close to pr
 
 ## Eurypterid
 
-![Eurypterid](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Eurypterid/Eurypterid_east.png "Eurypterid")
+![Eurypterid](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Eurypterid/Eurypterid_east.png "Eurypterid")
 
 Despite being commonly known as “sea scorpions,” Only the earliest forms of Eurypterid were marine, with most of the later ones living in brackish or freshwater. Some may have had dual respiratory systems and may have been able to go on land for short periods of time, like some modern crabs.
 
@@ -4310,7 +4215,7 @@ Despite being commonly known as “sea scorpions,” Only the earliest forms of 
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -4352,7 +4257,6 @@ Despite being commonly known as “sea scorpions,” Only the earliest forms of 
 
 **Swim speed:** 14.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 9 days
@@ -4377,13 +4281,11 @@ Despite being commonly known as “sea scorpions,” Only the earliest forms of 
 
 **Egg value per year:** $467
 
-
 ### Apparel
 
 **Armor - Sharp:** 45.0%
 
 **Armor - Blunt:** 45.0%
-
 
 ### Combat
 
@@ -4424,7 +4326,7 @@ Scientific name: Gallimimus bullatus
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -4470,7 +4372,6 @@ Scientific name: Gallimimus bullatus
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 7.5 days
@@ -4509,7 +4410,6 @@ Scientific name: Gallimimus bullatus
 
 **Wool value per year:** $81
 
-
 ### Combat
 
 **Melee DPS:** 3.25 ( 9.7 x 62% / 1.85 )
@@ -4521,7 +4421,7 @@ Scientific name: Gallimimus bullatus
 
 ## Giant ammonite
 
-![Giant ammonite](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/GiantAmmonite/GiantAmmonite_east.png "Giant ammonite")
+![Giant ammonite](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/GiantAmmonite/GiantAmmonite_east.png "Giant ammonite")
 
 Closely related to modern octopus and squids, these prehistoric molluscs had curled shells. Due to how common they were on Earth, they make for excellent index fossils. They had a varied diet, from scavenging off the kills of other animals to predating on smaller fish. They are often predated upon by larger sea life. This specific type is larger than most others of its kind.
 
@@ -4569,7 +4469,7 @@ Closely related to modern octopus and squids, these prehistoric molluscs had cur
 
 **Minimum comfortable temperature:** -45.0C
 
-**Immunity gain speed:** 100%
+**Immunity gain speed:** 99%
 
 **Life expectancy:** 15
 
@@ -4588,7 +4488,6 @@ Closely related to modern octopus and squids, these prehistoric molluscs had cur
 **Body size:** 2.00
 
 **Swim speed:** 4.00 c/s
-
 
 ### Animal productivity
 
@@ -4616,7 +4515,6 @@ Closely related to modern octopus and squids, these prehistoric molluscs had cur
 
 **Egg value per year:** $583
 
-
 ### Combat
 
 **Melee DPS:** 1.97 ( 7 x 62% / 2.2 )
@@ -4628,7 +4526,7 @@ Closely related to modern octopus and squids, these prehistoric molluscs had cur
 
 ## Henodus
 
-![Henodus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Henodus/Henodus_east.png "Henodus")
+![Henodus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Henodus/Henodus_east.png "Henodus")
 
 A small prehistoric turtle. Its weak legs mean that it spends very little time on land, likely only going on land to lay eggs. It uses baleen in its mouth similar to whales to filter feed.
 
@@ -4636,7 +4534,7 @@ Scientific name:Henodus chelyops
 
 ### Basics
 
-**Market value:** $750
+**Market value:** $670
 
 **Flammability:** 70%
 
@@ -4650,7 +4548,7 @@ Scientific name:Henodus chelyops
 
 **Toxic environment resistance:** 0%
 
-**Move speed:** 0.50 c/s
+**Move speed:** 0.48 c/s
 
 **Trainability:** None
 
@@ -4660,7 +4558,7 @@ Scientific name:Henodus chelyops
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 75
+**Carrying capacity:** 74
 
 **Pack animal:** No
 
@@ -4688,14 +4586,15 @@ Scientific name:Henodus chelyops
 
 **Minimum handling skill:** 5
 
+**Eating speed:** 98%
+
 **Revenge chance on tame fail:** 25%
 
 **Revenge chance on harm:** 35%
 
 **Body size:** 1.00
 
-**Swim speed:** 5.00 c/s
-
+**Swim speed:** 4.80 c/s
 
 ### Animal productivity
 
@@ -4723,17 +4622,15 @@ Scientific name:Henodus chelyops
 
 **Egg value per year:** $280
 
-
 ### Apparel
 
 **Armor - Sharp:** 50.0%
 
 **Armor - Blunt:** 35.0%
 
-
 ### Combat
 
-**Melee DPS:** 3.10 ( 12 x 62% / 2.4 )
+**Melee DPS:** 3.06 ( 12 x 61% / 2.4 )
 
 **Melee armor penetration:** 18%
 
@@ -4770,7 +4667,7 @@ Scientific name: Homalocephale calathocercos
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -4812,7 +4709,6 @@ Scientific name: Homalocephale calathocercos
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 5 days
@@ -4839,7 +4735,6 @@ Scientific name: Homalocephale calathocercos
 
 **Egg value per year:** $414
 
-
 ### Combat
 
 **Melee DPS:** 2.19 ( 5.75 x 62% / 1.63 )
@@ -4847,7 +4742,6 @@ Scientific name: Homalocephale calathocercos
 **Melee armor penetration:** 8.6%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -4926,7 +4820,6 @@ Scientific name: Hypsilophodon foxii
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 5 days
@@ -4965,7 +4858,6 @@ Scientific name: Hypsilophodon foxii
 
 **Wool value per year:** $14
 
-
 ### Combat
 
 **Melee DPS:** 2.07 ( 4.5 x 62% / 1.35 )
@@ -4974,7 +4866,6 @@ Scientific name: Hypsilophodon foxii
 
 **Melee dodge chance:** 0%
 
-
 ### Social
 
 **Nuzzle interval:** 12 hours
@@ -4982,7 +4873,7 @@ Scientific name: Hypsilophodon foxii
 
 ## Icthyosaurus
 
-![Icthyosaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Icthyosaurus/Icthyosaurus_east.png "Icthyosaurus")
+![Icthyosaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Icthyosaurus/Icthyosaurus_east.png "Icthyosaurus")
 
 The Ichthyosaurus may look superficially like a prehistoric dolphin,‭ but ‬Ichthyosaurus was actually an aquatic reptile.‭ Its hands and feed had over time modified into flippers.
 
@@ -5010,7 +4901,7 @@ Scientific name: Ichthyosaurus communis
 
 **Trainability:** Intermediate
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -5052,7 +4943,6 @@ Scientific name: Ichthyosaurus communis
 
 **Swim speed:** 7.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 7 days
@@ -5064,7 +4954,6 @@ Scientific name: Ichthyosaurus communis
 **Adult meat amount:** 420
 
 **Meat per day during growth:** 2.8
-
 
 ### Combat
 
@@ -5085,13 +4974,13 @@ Scienfitic name: Iguanodon bernissartensis
 
 ### Basics
 
-**Market value:** $250
+**Market value:** $188
 
 **Flammability:** 70%
 
-**Meat amount:** 378
+**Meat amount:** 189
 
-**Leather amount:** 108
+**Leather amount:** 54
 
 **Leather type:** Medium dinosaur hide
 
@@ -5099,21 +4988,21 @@ Scienfitic name: Iguanodon bernissartensis
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 2.7
+**Max nutrition:** 2.03
 
-**Move speed:** 3.90 c/s
+**Move speed:** 3.51 c/s
 
 **Trainability:** Intermediate
 
 **Sex:** Female
 
-**Growth:** 100%
+**Growth:** 90%
 
 **Filth rate:** 17.0
 
 **Caravan riding speed:** 110%
 
-**Carrying capacity:** 202
+**Carrying capacity:** 101
 
 **Pack animal:** Yes
 
@@ -5135,7 +5024,7 @@ Scienfitic name: Iguanodon bernissartensis
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.88
+**Food consumption:** 0.66
 
 **Diet:** Vegetables, seeds, live plants, live trees, meals, processed foods, liquor, kibble
 
@@ -5145,10 +5034,9 @@ Scienfitic name: Iguanodon bernissartensis
 
 **Revenge chance on harm:** 10%
 
-**Body size:** 2.70
+**Body size:** 1.35
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -5176,12 +5064,11 @@ Scienfitic name: Iguanodon bernissartensis
 
 **Egg value per year:** $707
 
-
 ### Combat
 
-**Melee DPS:** 3.72 ( 9 x 62% / 1.5 )
+**Melee DPS:** 2.79 ( 6.75 x 62% / 1.5 )
 
-**Melee armor penetration:** 13%
+**Melee armor penetration:** 10%
 
 **Melee dodge chance:** 0%
 
@@ -5216,7 +5103,7 @@ Scientific Name: Inostrancevia alexandri
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -5258,7 +5145,6 @@ Scientific Name: Inostrancevia alexandri
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 12 days
@@ -5281,7 +5167,6 @@ Scientific Name: Inostrancevia alexandri
 
 **Egg value per year:** $310
 
-
 ### Combat
 
 **Melee DPS:** 4.96 ( 14 x 62% / 1.75 )
@@ -5293,7 +5178,7 @@ Scientific Name: Inostrancevia alexandri
 
 ## Jamoytius
 
-![Jamoytius](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Jamoytius/Jamoytius_east.png "Jamoytius")
+![Jamoytius](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Jamoytius/Jamoytius_east.png "Jamoytius")
 
 Primitive and eel-like, this jawless fish fed primarily upon detritus.
 
@@ -5321,7 +5206,7 @@ Scientific Name:Jamoytius kerwoodi
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -5343,7 +5228,7 @@ Scientific Name:Jamoytius kerwoodi
 
 **Minimum comfortable temperature:** -10.0C
 
-**Immunity gain speed:** 99%
+**Immunity gain speed:** 100%
 
 **Life expectancy:** 15
 
@@ -5362,7 +5247,6 @@ Scientific Name:Jamoytius kerwoodi
 **Body size:** 0.80
 
 **Swim speed:** 7.00 c/s
-
 
 ### Animal productivity
 
@@ -5390,7 +5274,6 @@ Scientific Name:Jamoytius kerwoodi
 
 **Egg value per year:** $672
 
-
 ### Combat
 
 **Melee DPS:** 4.77 ( 20 x 62% / 2.6 )
@@ -5398,7 +5281,6 @@ Scientific Name:Jamoytius kerwoodi
 **Melee armor penetration:** 30%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -5415,13 +5297,13 @@ Scientific name: Juravenator foxii
 
 ### Basics
 
-**Market value:** $40
+**Market value:** $100
 
 **Flammability:** 70%
 
-**Meat amount:** 9
+**Meat amount:** 33
 
-**Leather amount:** 2
+**Leather amount:** 17
 
 **Leather type:** Downy hide
 
@@ -5429,19 +5311,19 @@ Scientific name: Juravenator foxii
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 0.13
+**Max nutrition:** 0.22
 
-**Move speed:** 2.25 c/s
+**Move speed:** 4.50 c/s
 
 **Trainability:** None
 
 **Sex:** Female
 
-**Growth:** 15%
+**Growth:** 100%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 2
+**Carrying capacity:** 16
 
 **Pack animal:** No
 
@@ -5463,7 +5345,7 @@ Scientific name: Juravenator foxii
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.51
+**Food consumption:** 1.28
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -5473,10 +5355,9 @@ Scientific name: Juravenator foxii
 
 **Revenge chance on harm:** 1%
 
-**Body size:** 0.02
+**Body size:** 0.22
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -5516,15 +5397,13 @@ Scientific name: Juravenator foxii
 
 **Wool value per year:** $14
 
-
 ### Combat
 
-**Melee DPS:** 0.52 ( 1.13 x 62% / 1.35 )
+**Melee DPS:** 1.03 ( 2.25 x 62% / 1.35 )
 
-**Melee armor penetration:** 1.7%
+**Melee armor penetration:** 3.4%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -5533,7 +5412,7 @@ Scientific name: Juravenator foxii
 
 ## Kaikaifilu
 
-![Kaikaifilu](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Kaikaifilu/Kaikaifilu_east.png "Kaikaifilu")
+![Kaikaifilu](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Kaikaifilu/Kaikaifilu_east.png "Kaikaifilu")
 
 The largest of antarctic tylosaurs, it was one of the few large predators in its environment. It likely predates upon anything smaller than it.
 
@@ -5603,7 +5482,6 @@ Scientific Name:Kaikaifilu hervei
 
 **Swim speed:** 9.50 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 12 days
@@ -5613,7 +5491,6 @@ Scientific Name:Kaikaifilu hervei
 **Adult meat amount:** 364
 
 **Meat per day during growth:** 2.02
-
 
 ### Combat
 
@@ -5626,7 +5503,7 @@ Scientific Name:Kaikaifilu hervei
 
 ## Kaiwhekea
 
-![Kaiwhekea](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Kaiwhekea/Kaiwhekea_east.png "Kaiwhekea")
+![Kaiwhekea](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Kaiwhekea/Kaiwhekea_east.png "Kaiwhekea")
 
 Despite weighing over one ton, it was actually rather small for a plesiosaur. Its mouth is filled with a multitude of small conical teeth that make it an expert at catching fish.
 
@@ -5634,7 +5511,7 @@ Scientific Name:Kaiwhekea katiki
 
 ### Basics
 
-**Market value:** $2300
+**Market value:** $3040
 
 **Flammability:** 70%
 
@@ -5650,17 +5527,17 @@ Scientific Name:Kaiwhekea katiki
 
 **Max nutrition:** 3.8
 
-**Move speed:** 1.65 c/s
+**Move speed:** 2.88 c/s
 
 **Trainability:** Intermediate
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 214
+**Carrying capacity:** 279
 
 **Pack animal:** No
 
@@ -5676,7 +5553,7 @@ Scientific Name:Kaiwhekea katiki
 
 **Minimum comfortable temperature:** -25.0C
 
-**Immunity gain speed:** 90%
+**Immunity gain speed:** 100%
 
 **Life expectancy:** 90
 
@@ -5688,7 +5565,7 @@ Scientific Name:Kaiwhekea katiki
 
 **Minimum handling skill:** 9
 
-**Eating speed:** 79%
+**Eating speed:** 98%
 
 **Revenge chance on tame fail:** 85%
 
@@ -5696,8 +5573,7 @@ Scientific Name:Kaiwhekea katiki
 
 **Body size:** 3.80
 
-**Swim speed:** 4.84 c/s
-
+**Swim speed:** 8.45 c/s
 
 ### Animal productivity
 
@@ -5709,10 +5585,9 @@ Scientific Name:Kaiwhekea katiki
 
 **Meat per day during growth:** 3.55
 
-
 ### Combat
 
-**Melee DPS:** 4.90 ( 18.5 x 53% / 2 )
+**Melee DPS:** 5.67 ( 18.5 x 61% / 2 )
 
 **Melee armor penetration:** 28%
 
@@ -5749,7 +5624,7 @@ Scientific name: Kaprosuchus saharicus
 
 **Trainability:** Intermediate
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -5791,7 +5666,6 @@ Scientific name: Kaprosuchus saharicus
 
 **Swim speed:** 10.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 7.5 days
@@ -5816,7 +5690,6 @@ Scientific name: Kaprosuchus saharicus
 
 **Egg value per year:** $1232
 
-
 ### Combat
 
 **Melee DPS:** 3.99 ( 11.25 x 62% / 1.75 )
@@ -5836,13 +5709,13 @@ Scientific name: Kentrosaurus aethiopicus
 
 ### Basics
 
-**Market value:** $210
+**Market value:** $530
 
 **Flammability:** 70%
 
-**Meat amount:** 39
+**Meat amount:** 392
 
-**Leather amount:** 19
+**Leather amount:** 112
 
 **Leather type:** Medium dinosaur hide
 
@@ -5850,19 +5723,19 @@ Scientific name: Kentrosaurus aethiopicus
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 1.68
+**Max nutrition:** 2.8
 
-**Move speed:** 2.40 c/s
+**Move speed:** 4.80 c/s
 
 **Trainability:** Intermediate
 
-**Sex:** Female
+**Sex:** Male
 
-**Growth:** 23%
+**Growth:** 100%
 
 **Filth rate:** 16.0
 
-**Carrying capacity:** 21
+**Carrying capacity:** 210
 
 **Pack animal:** Yes
 
@@ -5884,7 +5757,7 @@ Scientific name: Kentrosaurus aethiopicus
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.37
+**Food consumption:** 0.93
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -5894,10 +5767,9 @@ Scientific name: Kentrosaurus aethiopicus
 
 **Revenge chance on harm:** 20%
 
-**Body size:** 0.28
+**Body size:** 2.80
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -5925,19 +5797,18 @@ Scientific name: Kentrosaurus aethiopicus
 
 **Egg value per year:** $660
 
-
 ### Combat
 
-**Melee DPS:** 2.20 ( 7.08 x 62% / 2 )
+**Melee DPS:** 4.39 ( 14.17 x 62% / 2 )
 
-**Melee armor penetration:** 11%
+**Melee armor penetration:** 21%
 
 **Melee dodge chance:** 0%
 
 
 ## Kronosaurus
 
-![Kronosaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Kronosaurus/Kronosaurus_east.png "Kronosaurus")
+![Kronosaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Kronosaurus/Kronosaurus_east.png "Kronosaurus")
 
 Kronosaurus was a carnivorous pliosaurs. It had an elongated head, a short neck, a stiff body propelled by four flippers, and a relatively short tail. The posterior flippers were larger than the anterior.
 
@@ -5965,7 +5836,7 @@ Scientific Name:Kronosaurus queenslandicus
 
 **Trainability:** Intermediate
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -6007,7 +5878,6 @@ Scientific Name:Kronosaurus queenslandicus
 
 **Swim speed:** 10.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 12 days
@@ -6019,7 +5889,6 @@ Scientific Name:Kronosaurus queenslandicus
 **Adult meat amount:** 770
 
 **Meat per day during growth:** 5.13
-
 
 ### Combat
 
@@ -6040,13 +5909,13 @@ Scientific Name: Leaellynasaura amicagraphica
 
 ### Basics
 
-**Market value:** $60
+**Market value:** $150
 
 **Flammability:** 70%
 
-**Meat amount:** 15
+**Meat amount:** 70
 
-**Leather amount:** 6
+**Leather amount:** 25
 
 **Leather type:** Downy hide
 
@@ -6054,19 +5923,19 @@ Scientific Name: Leaellynasaura amicagraphica
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 0.3
+**Max nutrition:** 0.5
 
-**Move speed:** 1.10 c/s
+**Move speed:** 2.20 c/s
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
-**Growth:** 29%
+**Growth:** 100%
 
 **Filth rate:** 8.0
 
-**Carrying capacity:** 4
+**Carrying capacity:** 38
 
 **Pack animal:** No
 
@@ -6088,7 +5957,7 @@ Scientific Name: Leaellynasaura amicagraphica
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.13
+**Food consumption:** 0.32
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -6098,10 +5967,9 @@ Scientific Name: Leaellynasaura amicagraphica
 
 **Revenge chance on harm:** 50%
 
-**Body size:** 0.05
+**Body size:** 0.50
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -6129,15 +5997,13 @@ Scientific Name: Leaellynasaura amicagraphica
 
 **Egg value per year:** $480
 
-
 ### Combat
 
-**Melee DPS:** 0.33 ( 0.94 x 62% / 1.78 )
+**Melee DPS:** 0.65 ( 1.88 x 62% / 1.78 )
 
-**Melee armor penetration:** 1.4%
+**Melee armor penetration:** 2.8%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -6146,7 +6012,7 @@ Scientific Name: Leaellynasaura amicagraphica
 
 ## Leedsichthys
 
-![Leedsichthys](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Leedsichthys/Leedsichthys_east.png "Leedsichthys")
+![Leedsichthys](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Leedsichthys/Leedsichthys_east.png "Leedsichthys")
 
 The largest ray-finned fish and one of the largest fish of all time, it was actually a gentle giant of sorts, filtering the water for food instead of hunting down prey.
 
@@ -6172,7 +6038,7 @@ Scientific Name:Leedsichthys problematicus
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -6214,7 +6080,6 @@ Scientific Name:Leedsichthys problematicus
 
 **Swim speed:** 5.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 13 days
@@ -6241,7 +6106,6 @@ Scientific Name:Leedsichthys problematicus
 
 **Egg value per year:** $258
 
-
 ### Combat
 
 **Melee DPS:** 4.65 ( 18.75 x 62% / 2.5 )
@@ -6250,7 +6114,6 @@ Scientific Name:Leedsichthys problematicus
 
 **Melee dodge chance:** 0%
 
-
 ### Social
 
 **Nuzzle interval:** 2.5 days
@@ -6258,7 +6121,7 @@ Scientific Name:Leedsichthys problematicus
 
 ## Liopleurodon
 
-![Liopleurodon](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Liopleurodon/Liopleurodon_east.png "Liopleurodon")
+![Liopleurodon](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Liopleurodon/Liopleurodon_east.png "Liopleurodon")
 
 The Liopleurodon was the apex predator of Europe’s seas during the mid-to-late Jurassic and reached sizes larger than a killer whale. While most plesiosaurs fed on fish and had long necks, Liopleurodon had a shorter neck and a larger head, indicating that it predated on other marine reptiles as well as fish. It is also perfectly willing to eat any unlucky humanoid that is swimming through its domain.
 
@@ -6328,7 +6191,6 @@ Scientific name: L. ferox
 
 **Swim speed:** 7.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 12 days
@@ -6340,7 +6202,6 @@ Scientific name: L. ferox
 **Adult meat amount:** 560
 
 **Meat per day during growth:** 2.67
-
 
 ### Combat
 
@@ -6423,7 +6284,6 @@ Scientific Name: Lystrosaurus hedini
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 4 days
@@ -6450,7 +6310,6 @@ Scientific Name: Lystrosaurus hedini
 
 **Egg value per year:** $1860
 
-
 ### Combat
 
 **Melee DPS:** 0.83 ( 2.5 x 62% / 1.88 )
@@ -6458,7 +6317,6 @@ Scientific Name: Lystrosaurus hedini
 **Melee armor penetration:** 3.7%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -6475,13 +6333,13 @@ Scientific name: Maiasaura peeblesorum
 
 ### Basics
 
-**Market value:** $114
+**Market value:** $285
 
 **Flammability:** 70%
 
-**Meat amount:** 31
+**Meat amount:** 280
 
-**Leather amount:** 16
+**Leather amount:** 80
 
 **Leather type:** Medium dinosaur hide
 
@@ -6489,21 +6347,21 @@ Scientific name: Maiasaura peeblesorum
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 1.2
+**Max nutrition:** 2
 
-**Move speed:** 1.75 c/s
+**Move speed:** 3.50 c/s
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
-**Growth:** 0.82%
+**Growth:** 100%
 
 **Filth rate:** 16.0
 
 **Caravan riding speed:** 100%
 
-**Carrying capacity:** 15
+**Carrying capacity:** 150
 
 **Pack animal:** Yes
 
@@ -6527,7 +6385,7 @@ Scientific name: Maiasaura peeblesorum
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.32
+**Food consumption:** 0.8
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -6537,10 +6395,9 @@ Scientific name: Maiasaura peeblesorum
 
 **Revenge chance on harm:** 15%
 
-**Body size:** 0.20
+**Body size:** 2.00
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -6568,19 +6425,18 @@ Scientific name: Maiasaura peeblesorum
 
 **Egg value per year:** $1273
 
-
 ### Combat
 
-**Melee DPS:** 0.97 ( 3.13 x 62% / 2 )
+**Melee DPS:** 1.94 ( 6.25 x 62% / 2 )
 
-**Melee armor penetration:** 4.7%
+**Melee armor penetration:** 9.4%
 
 **Melee dodge chance:** 0%
 
 
 ## Megalodon
 
-![Megalodon](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Megalodon/Megalodon_east.png "Megalodon")
+![Megalodon](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Megalodon/Megalodon_east.png "Megalodon")
 
 The largest known shark species of all time. Their range covers virtually all warm oceans, with their young living in the warmer shallower waters. They tend to feed upon large prey, such as whales and sea turtles.
 
@@ -6608,7 +6464,7 @@ Scientific name: Otodus megalodon
 
 **Trainability:** Intermediate
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -6650,7 +6506,6 @@ Scientific name: Otodus megalodon
 
 **Swim speed:** 16.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 14 days
@@ -6663,13 +6518,11 @@ Scientific name: Otodus megalodon
 
 **Meat per day during growth:** 10.77
 
-
 ### Apparel
 
 **Armor - Sharp:** 25.0%
 
 **Armor - Blunt:** 15.0%
-
 
 ### Combat
 
@@ -6678,7 +6531,6 @@ Scientific name: Otodus megalodon
 **Melee armor penetration:** 75%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -6695,7 +6547,7 @@ Scientific name: Meganeura brongniarti
 
 ### Basics
 
-**Market value:** $205
+**Market value:** $225
 
 **Flammability:** 70%
 
@@ -6717,7 +6569,7 @@ Scientific name: Meganeura brongniarti
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -6759,7 +6611,6 @@ Scientific name: Meganeura brongniarti
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 14 days
@@ -6786,10 +6637,9 @@ Scientific name: Meganeura brongniarti
 
 **Egg value per year:** $2143
 
-
 ### Combat
 
-**Melee DPS:** 1.98 ( 5.75 x 56% / 1.63 )
+**Melee DPS:** 2.19 ( 5.75 x 62% / 1.63 )
 
 **Melee armor penetration:** 8.6%
 
@@ -6848,7 +6698,7 @@ Scientific name:Minmi paravertebra
 
 **Minimum comfortable temperature:** -25.0C
 
-**Immunity gain speed:** 94%
+**Immunity gain speed:** 91%
 
 **Life expectancy:** 85
 
@@ -6867,7 +6717,6 @@ Scientific name:Minmi paravertebra
 **Body size:** 1.40
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -6895,7 +6744,6 @@ Scientific name:Minmi paravertebra
 
 **Egg value per year:** $643
 
-
 ### Apparel
 
 **Armor - Sharp:** 70.0%
@@ -6903,7 +6751,6 @@ Scientific name:Minmi paravertebra
 **Armor - Blunt:** 50.0%
 
 **Armor - Heat:** 10.0%
-
 
 ### Combat
 
@@ -6913,7 +6760,6 @@ Scientific name:Minmi paravertebra
 
 **Melee dodge chance:** 0%
 
-
 ### Social
 
 **Nuzzle interval:** 12 hours
@@ -6921,7 +6767,7 @@ Scientific name:Minmi paravertebra
 
 ## Mosasaurus
 
-![Mosasaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Mosasaurus/Mosasaurus_east.png "Mosasaurus")
+![Mosasaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Mosasaurus/Mosasaurus_east.png "Mosasaurus")
 
 Mosasaurus swam using its long crocodile-like body in an undulating motion to swim and devoured all kinds of prey with its massive jaws and sharp, cone-shaped teeth. It lives and hunts the well-lit surface waters of the oceans.
 
@@ -6971,7 +6817,7 @@ Scientific name: Mosasaurus hoffmannii
 
 **Minimum comfortable temperature:** -25.0C
 
-**Immunity gain speed:** 100%
+**Immunity gain speed:** 98%
 
 **Life expectancy:** 70
 
@@ -6991,7 +6837,6 @@ Scientific name: Mosasaurus hoffmannii
 
 **Swim speed:** 9.50 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 15 days
@@ -7003,7 +6848,6 @@ Scientific name: Mosasaurus hoffmannii
 **Adult meat amount:** 980
 
 **Meat per day during growth:** 5.44
-
 
 ### Combat
 
@@ -7086,7 +6930,6 @@ Scientific name: Nanosaurus agilis
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 6 days
@@ -7113,7 +6956,6 @@ Scientific name: Nanosaurus agilis
 
 **Egg value per year:** $300
 
-
 ### Combat
 
 **Melee DPS:** 1.91 ( 5 x 62% / 1.63 )
@@ -7133,13 +6975,13 @@ Scientific name: Olorotitan arharensis
 
 ### Basics
 
-**Market value:** $90
+**Market value:** $169
 
 **Flammability:** 70%
 
-**Meat amount:** 42
+**Meat amount:** 210
 
-**Leather amount:** 19
+**Leather amount:** 60
 
 **Leather type:** Medium dinosaur hide
 
@@ -7147,21 +6989,21 @@ Scientific name: Olorotitan arharensis
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 1.8
+**Max nutrition:** 2.25
 
-**Move speed:** 1.80 c/s
+**Move speed:** 3.24 c/s
 
 **Trainability:** None
 
 **Sex:** Female
 
-**Growth:** 31%
+**Growth:** 71%
 
 **Filth rate:** 16.0
 
 **Caravan riding speed:** 100%
 
-**Carrying capacity:** 22
+**Carrying capacity:** 112
 
 **Pack animal:** Yes
 
@@ -7185,7 +7027,7 @@ Scientific name: Olorotitan arharensis
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.38
+**Food consumption:** 0.72
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -7195,10 +7037,9 @@ Scientific name: Olorotitan arharensis
 
 **Revenge chance on harm:** 35%
 
-**Body size:** 0.30
+**Body size:** 1.50
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -7226,12 +7067,11 @@ Scientific name: Olorotitan arharensis
 
 **Egg value per year:** $866
 
-
 ### Combat
 
-**Melee DPS:** 1.30 ( 4.19 x 62% / 2 )
+**Melee DPS:** 1.95 ( 6.28 x 62% / 2 )
 
-**Melee armor penetration:** 6.3%
+**Melee armor penetration:** 9.4%
 
 **Melee dodge chance:** 0%
 
@@ -7246,7 +7086,7 @@ Scientific name: Onchiodon manebachensis
 
 ### Basics
 
-**Market value:** $68
+**Market value:** $155
 
 **Flammability:** 70%
 
@@ -7262,17 +7102,17 @@ Scientific name: Onchiodon manebachensis
 
 **Max nutrition:** 0.3
 
-**Move speed:** 3.83 c/s
+**Move speed:** 4.50 c/s
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 20
+**Carrying capacity:** 22
 
 **Pack animal:** No
 
@@ -7300,16 +7140,13 @@ Scientific name: Onchiodon manebachensis
 
 **Minimum handling skill:** 1
 
-**Eating speed:** 59%
-
 **Revenge chance on tame fail:** 0%
 
 **Revenge chance on harm:** 0%
 
 **Body size:** 0.30
 
-**Swim speed:** 4.68 c/s
-
+**Swim speed:** 5.50 c/s
 
 ### Animal productivity
 
@@ -7335,10 +7172,9 @@ Scientific name: Onchiodon manebachensis
 
 **Egg value per year:** $600
 
-
 ### Combat
 
-**Melee DPS:** 4.11 ( 14 x 59% / 2 )
+**Melee DPS:** 4.34 ( 14 x 62% / 2 )
 
 **Melee armor penetration:** 21%
 
@@ -7355,13 +7191,13 @@ Scientific name: Ornithomimus velox
 
 ### Basics
 
-**Market value:** $180
+**Market value:** $340
 
 **Flammability:** 70%
 
-**Meat amount:** 31
+**Meat amount:** 140
 
-**Leather amount:** 16
+**Leather amount:** 40
 
 **Leather type:** Downy hide
 
@@ -7369,21 +7205,21 @@ Scientific name: Ornithomimus velox
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 1.2
+**Max nutrition:** 1.5
 
-**Move speed:** 4.00 c/s
+**Move speed:** 7.20 c/s
 
 **Trainability:** None
 
 **Sex:** Male
 
-**Growth:** 6.8%
+**Growth:** 60%
 
 **Filth rate:** 5.5
 
 **Caravan riding speed:** 150%
 
-**Carrying capacity:** 15
+**Carrying capacity:** 75
 
 **Pack animal:** No
 
@@ -7407,7 +7243,7 @@ Scientific name: Ornithomimus velox
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.29
+**Food consumption:** 0.54
 
 **Diet:** Vegetables, raw meat, corpses, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -7417,10 +7253,9 @@ Scientific name: Ornithomimus velox
 
 **Revenge chance on harm:** 20%
 
-**Body size:** 0.20
+**Body size:** 1.00
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -7460,19 +7295,18 @@ Scientific name: Ornithomimus velox
 
 **Wool value per year:** $65
 
-
 ### Combat
 
-**Melee DPS:** 1.72 ( 3.75 x 62% / 1.35 )
+**Melee DPS:** 2.58 ( 5.63 x 62% / 1.35 )
 
-**Melee armor penetration:** 5.6%
+**Melee armor penetration:** 8.4%
 
 **Melee dodge chance:** 0%
 
 
 ## Orthoceras
 
-![Orthoceras](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Orthoceras/OrthocerasA_east.png "Orthoceras")
+![Orthoceras](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Orthoceras/OrthocerasA_east.png "Orthoceras")
 
 A distant relative of modern nautilus, these creatures instead have a long conical shell. Their name means “straight horn.”
 
@@ -7480,7 +7314,7 @@ Scientific name: Orthoceras regulare
 
 ### Basics
 
-**Market value:** $420
+**Market value:** $385
 
 **Flammability:** 70%
 
@@ -7540,8 +7374,7 @@ Scientific name: Orthoceras regulare
 
 **Body size:** 1.80
 
-**Swim speed:** 4.00 c/s
-
+**Swim speed:** 3.36 c/s
 
 ### Animal productivity
 
@@ -7566,7 +7399,6 @@ Scientific name: Orthoceras regulare
 **Egg market value:** $26
 
 **Egg value per year:** $234
-
 
 ### Combat
 
@@ -7653,7 +7485,6 @@ Scientific name: Ouranosaurus nigeriensis
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 6 days
@@ -7679,7 +7510,6 @@ Scientific name: Ouranosaurus nigeriensis
 **Egg market value:** $33
 
 **Egg value per year:** $990
-
 
 ### Combat
 
@@ -7720,7 +7550,7 @@ Scientific name: Oviraptor philoceratops
 
 **Trainability:** Advanced
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -7742,7 +7572,7 @@ Scientific name: Oviraptor philoceratops
 
 **Minimum comfortable temperature:** -8.0C
 
-**Immunity gain speed:** 93%
+**Immunity gain speed:** 100%
 
 **Life expectancy:** 9
 
@@ -7761,7 +7591,6 @@ Scientific name: Oviraptor philoceratops
 **Body size:** 0.70
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -7789,7 +7618,6 @@ Scientific name: Oviraptor philoceratops
 
 **Egg value per year:** $218
 
-
 ### Combat
 
 **Melee DPS:** 3.34 ( 8.75 x 62% / 1.63 )
@@ -7809,7 +7637,7 @@ Scientific name: Pachycephalosaurus wyomingensis
 
 ### Basics
 
-**Market value:** $190
+**Market value:** $275
 
 **Flammability:** 70%
 
@@ -7825,17 +7653,17 @@ Scientific name: Pachycephalosaurus wyomingensis
 
 **Max nutrition:** 2.5
 
-**Move speed:** 2.98 c/s
+**Move speed:** 3.43 c/s
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
 **Filth rate:** 10.0
 
-**Carrying capacity:** 159
+**Carrying capacity:** 188
 
 **Pack animal:** No
 
@@ -7851,7 +7679,7 @@ Scientific name: Pachycephalosaurus wyomingensis
 
 **Minimum comfortable temperature:** -15.0C
 
-**Immunity gain speed:** 78%
+**Immunity gain speed:** 100%
 
 **Life expectancy:** 32
 
@@ -7863,16 +7691,13 @@ Scientific name: Pachycephalosaurus wyomingensis
 
 **Minimum handling skill:** 5
 
-**Eating speed:** 82%
-
 **Revenge chance on tame fail:** 20%
 
 **Revenge chance on harm:** 25%
 
 **Body size:** 2.50
 
-**Swim speed:** 0.81 c/s
-
+**Swim speed:** 0.93 c/s
 
 ### Animal productivity
 
@@ -7900,10 +7725,9 @@ Scientific name: Pachycephalosaurus wyomingensis
 
 **Egg value per year:** $818
 
-
 ### Combat
 
-**Melee DPS:** 3.46 ( 12.63 x 57% / 2.06 )
+**Melee DPS:** 3.80 ( 12.63 x 62% / 2.06 )
 
 **Melee armor penetration:** 19%
 
@@ -7920,13 +7744,13 @@ Scientific name: Pachyrhinosaurus canadensis
 
 ### Basics
 
-**Market value:** $370
+**Market value:** $148
 
 **Flammability:** 70%
 
-**Meat amount:** 420
+**Meat amount:** 42
 
-**Leather amount:** 120
+**Leather amount:** 19
 
 **Leather type:** Heavy dinosaur hide
 
@@ -7934,21 +7758,21 @@ Scientific name: Pachyrhinosaurus canadensis
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 3
+**Max nutrition:** 1.8
 
-**Move speed:** 5.00 c/s
+**Move speed:** 2.50 c/s
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
-**Growth:** 100%
+**Growth:** 26%
 
 **Filth rate:** 16.0
 
 **Caravan riding speed:** 150%
 
-**Carrying capacity:** 225
+**Carrying capacity:** 22
 
 **Pack animal:** Yes
 
@@ -7972,7 +7796,7 @@ Scientific name: Pachyrhinosaurus canadensis
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 1.22
+**Food consumption:** 0.49
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -7982,10 +7806,9 @@ Scientific name: Pachyrhinosaurus canadensis
 
 **Revenge chance on harm:** 25%
 
-**Body size:** 3.00
+**Body size:** 0.30
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -8013,15 +7836,13 @@ Scientific name: Pachyrhinosaurus canadensis
 
 **Egg value per year:** $720
 
-
 ### Combat
 
-**Melee DPS:** 5.47 ( 18.75 x 62% / 2.13 )
+**Melee DPS:** 2.74 ( 9.38 x 62% / 2.13 )
 
-**Melee armor penetration:** 28%
+**Melee armor penetration:** 14%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -8058,7 +7879,7 @@ Scientific name: Panphagia protos
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -8100,7 +7921,6 @@ Scientific name: Panphagia protos
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 5 days
@@ -8126,7 +7946,6 @@ Scientific name: Panphagia protos
 **Egg market value:** $20
 
 **Egg value per year:** $600
-
 
 ### Combat
 
@@ -8213,7 +8032,6 @@ Scientific name: Parasaurolophus walkeri
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 6 days
@@ -8239,7 +8057,6 @@ Scientific name: Parasaurolophus walkeri
 **Egg market value:** $33
 
 **Egg value per year:** $825
-
 
 ### Combat
 
@@ -8322,7 +8139,6 @@ Scientific name: Pisanosaurus mertii
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 5 days
@@ -8349,7 +8165,6 @@ Scientific name: Pisanosaurus mertii
 
 **Egg value per year:** $630
 
-
 ### Combat
 
 **Melee DPS:** 2.07 ( 4.5 x 62% / 1.35 )
@@ -8357,7 +8172,6 @@ Scientific name: Pisanosaurus mertii
 **Melee armor penetration:** 6.7%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -8436,7 +8250,6 @@ Scientific name: Polacanthus foxii
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 12 days
@@ -8463,7 +8276,6 @@ Scientific name: Polacanthus foxii
 
 **Egg value per year:** $800
 
-
 ### Apparel
 
 **Armor - Sharp:** 75.0%
@@ -8471,7 +8283,6 @@ Scientific name: Polacanthus foxii
 **Armor - Blunt:** 55.0%
 
 **Armor - Heat:** 15.0%
-
 
 ### Combat
 
@@ -8492,13 +8303,13 @@ Scientific name: Protoceratops andrewsi
 
 ### Basics
 
-**Market value:** $225
+**Market value:** $120
 
 **Flammability:** 70%
 
-**Meat amount:** 53
+**Meat amount:** 18
 
-**Leather amount:** 21
+**Leather amount:** 8
 
 **Leather type:** Light dinosaur hide
 
@@ -8506,19 +8317,19 @@ Scientific name: Protoceratops andrewsi
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 0.56
+**Max nutrition:** 0.45
 
-**Move speed:** 3.60 c/s
+**Move speed:** 2.00 c/s
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
-**Growth:** 97%
+**Growth:** 8.5%
 
 **Filth rate:** 10.0
 
-**Carrying capacity:** 28
+**Carrying capacity:** 6
 
 **Pack animal:** No
 
@@ -8540,7 +8351,7 @@ Scientific name: Protoceratops andrewsi
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.96
+**Food consumption:** 0.51
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -8550,10 +8361,9 @@ Scientific name: Protoceratops andrewsi
 
 **Revenge chance on harm:** 5%
 
-**Body size:** 0.38
+**Body size:** 0.08
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -8581,15 +8391,13 @@ Scientific name: Protoceratops andrewsi
 
 **Egg value per year:** $720
 
-
 ### Combat
 
-**Melee DPS:** 1.37 ( 4.69 x 62% / 2.13 )
+**Melee DPS:** 0.91 ( 3.13 x 62% / 2.13 )
 
-**Melee armor penetration:** 7%
+**Melee armor penetration:** 4.7%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -8668,7 +8476,6 @@ Scientific name: Psittacosaurus mongoliensis
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 4.5 days
@@ -8695,7 +8502,6 @@ Scientific name: Psittacosaurus mongoliensis
 
 **Egg value per year:** $900
 
-
 ### Combat
 
 **Melee DPS:** 0.62 ( 1.94 x 62% / 1.94 )
@@ -8704,7 +8510,6 @@ Scientific name: Psittacosaurus mongoliensis
 
 **Melee dodge chance:** 10%
 
-
 ### Social
 
 **Nuzzle interval:** 6 hours
@@ -8712,7 +8517,7 @@ Scientific name: Psittacosaurus mongoliensis
 
 ## Pteranodon
 
-![Pteranodon](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Pterosaur/Pteranodon/PteranodonSitting_east.png "Pteranodon")
+![Pteranodon](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Pterosaur/Pteranodon/PteranodonSitting_east.png "Pteranodon")
 
 Pteranodon flies and hunts like modern albatross. Its streamlined skull and toothless jaws made diving into the water for fish an easy task.
 
@@ -8784,7 +8589,6 @@ Scientific name: Pteranodon longiceps
 
 **Swim speed:** 5.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 8 days
@@ -8808,7 +8612,6 @@ Scientific name: Pteranodon longiceps
 **Egg market value:** $55
 
 **Egg value per year:** $825
-
 
 ### Combat
 
@@ -8849,7 +8652,7 @@ Scientific name: Pulmonoscorpius kirktonensis
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -8891,7 +8694,6 @@ Scientific name: Pulmonoscorpius kirktonensis
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 6.67 days
@@ -8904,13 +8706,11 @@ Scientific name: Pulmonoscorpius kirktonensis
 
 **Meat per day during growth:** 1.3
 
-
 ### Apparel
 
 **Armor - Sharp:** 15.0%
 
 **Armor - Blunt:** 5.0%
-
 
 ### Combat
 
@@ -8923,7 +8723,7 @@ Scientific name: Pulmonoscorpius kirktonensis
 
 ## Quetzal
 
-![Quetzal](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Pterosaur/Quetzal/QuetzalSitting_east.png "Quetzal")
+![Quetzal](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Pterosaur/Quetzal/QuetzalSitting_east.png "Quetzal")
 
 Its name comes from the Aztec feathered serpent god, Quetzalcoatl. It was one of the largest known flying animals of all time and had the wingspan of a small plane. It also had the height of a giraffe. It is likely that it fueled its enormous metabolic needs by eating land vertebrates.
 
@@ -8931,13 +8731,13 @@ Scientific name: Quetzalcoatlus northropi
 
 ### Basics
 
-**Market value:** $950
+**Market value:** $760
 
 **Flammability:** 70%
 
-**Meat amount:** 532
+**Meat amount:** 479
 
-**Leather amount:** 152
+**Leather amount:** 137
 
 **Leather type:** Light dinosaur hide
 
@@ -8945,21 +8745,21 @@ Scientific name: Quetzalcoatlus northropi
 
 **Toxic environment resistance:** 0%
 
-**Fly speed:** 20.00 c/s
+**Fly speed:** 18.00 c/s
 
-**Max nutrition:** 3.8
+**Max nutrition:** 5.13
 
-**Move speed:** 3.00 c/s
+**Move speed:** 2.70 c/s
 
 **Trainability:** Advanced
 
 **Sex:** Female
 
-**Growth:** 100%
+**Growth:** 57%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 285
+**Carrying capacity:** 256
 
 **Pack animal:** No
 
@@ -8981,7 +8781,7 @@ Scientific name: Quetzalcoatlus northropi
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 1.28
+**Food consumption:** 1.02
 
 **Diet:** Raw meat, corpses, meals, processed foods, kibble
 
@@ -8991,10 +8791,9 @@ Scientific name: Quetzalcoatlus northropi
 
 **Revenge chance on harm:** 40%
 
-**Body size:** 3.80
+**Body size:** 3.42
 
 **Swim speed:** 1.00 c/s
-
 
 ### Animal productivity
 
@@ -9020,12 +8819,11 @@ Scientific name: Quetzalcoatlus northropi
 
 **Egg value per year:** $610
 
-
 ### Combat
 
-**Melee DPS:** 9.09 ( 22 x 62% / 1.5 )
+**Melee DPS:** 7.27 ( 17.6 x 62% / 1.5 )
 
-**Melee armor penetration:** 33%
+**Melee armor penetration:** 26%
 
 **Melee dodge chance:** 0%
 
@@ -9102,7 +8900,6 @@ Scientific name: Sarcosuchus imperator
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 12 days
@@ -9127,13 +8924,11 @@ Scientific name: Sarcosuchus imperator
 
 **Egg value per year:** $488
 
-
 ### Apparel
 
 **Armor - Sharp:** 18.0%
 
 **Armor - Blunt:** 10.0%
-
 
 ### Combat
 
@@ -9168,11 +8963,11 @@ A gigantic, graceful sauropod of unknown origin. The saurumbo is gentle by natur
 
 **Max nutrition:** 10
 
-**Move speed:** 3.85 c/s
+**Move speed:** 5.50 c/s
 
 **Trainability:** Advanced
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -9180,7 +8975,7 @@ A gigantic, graceful sauropod of unknown origin. The saurumbo is gentle by natur
 
 **Caravan riding speed:** 180%
 
-**Carrying capacity:** 675
+**Carrying capacity:** 750
 
 **Pack animal:** No
 
@@ -9196,7 +8991,7 @@ A gigantic, graceful sauropod of unknown origin. The saurumbo is gentle by natur
 
 **Minimum comfortable temperature:** -65.0C
 
-**Immunity gain speed:** 98%
+**Immunity gain speed:** 100%
 
 **Life expectancy:** 220
 
@@ -9208,16 +9003,13 @@ A gigantic, graceful sauropod of unknown origin. The saurumbo is gentle by natur
 
 **Minimum handling skill:** 10
 
-**Eating speed:** 97%
-
 **Revenge chance on tame fail:** 0%
 
 **Revenge chance on harm:** 100%
 
 **Body size:** 10.00
 
-**Swim speed:** 0.67 c/s
-
+**Swim speed:** 0.95 c/s
 
 ### Animal productivity
 
@@ -9243,7 +9035,6 @@ A gigantic, graceful sauropod of unknown origin. The saurumbo is gentle by natur
 
 **Egg value per year:** $3000
 
-
 ### Apparel
 
 **Armor - Sharp:** 60.0%
@@ -9252,10 +9043,9 @@ A gigantic, graceful sauropod of unknown origin. The saurumbo is gentle by natur
 
 **Armor - Heat:** 30.0%
 
-
 ### Combat
 
-**Melee DPS:** 5.63 ( 20.5 x 58% / 2.13 )
+**Melee DPS:** 5.98 ( 20.5 x 62% / 2.13 )
 
 **Melee armor penetration:** 31%
 
@@ -9264,7 +9054,7 @@ A gigantic, graceful sauropod of unknown origin. The saurumbo is gentle by natur
 
 ## Shonisaurus
 
-![Shonisaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Shonisaurus/Shonisaurus_east.png "Shonisaurus")
+![Shonisaurus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Shonisaurus/Shonisaurus_east.png "Shonisaurus")
 
 One of the larger species of ichthyosaur and even one of the largest marine reptiles of all time. They appear to be a relatively specialized offshoot of the main ichthyosaur evolutionary line.
 
@@ -9272,7 +9062,7 @@ Scientific name: Shonisaurus popularis
 
 ### Basics
 
-**Market value:** $1100
+**Market value:** $1095
 
 **Flammability:** 70%
 
@@ -9292,7 +9082,7 @@ Scientific name: Shonisaurus popularis
 
 **Trainability:** Intermediate
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -9314,7 +9104,7 @@ Scientific name: Shonisaurus popularis
 
 **Minimum comfortable temperature:** -25.0C
 
-**Immunity gain speed:** 98%
+**Immunity gain speed:** 100%
 
 **Life expectancy:** 40
 
@@ -9332,8 +9122,7 @@ Scientific name: Shonisaurus popularis
 
 **Body size:** 3.00
 
-**Swim speed:** 7.00 c/s
-
+**Swim speed:** 6.93 c/s
 
 ### Animal productivity
 
@@ -9346,7 +9135,6 @@ Scientific name: Shonisaurus popularis
 **Adult meat amount:** 420
 
 **Meat per day during growth:** 2.8
-
 
 ### Combat
 
@@ -9367,13 +9155,13 @@ Scientific name: Sinornithosaurus millenii
 
 ### Basics
 
-**Market value:** $165
+**Market value:** $88
 
 **Flammability:** 70%
 
-**Meat amount:** 60
+**Meat amount:** 19
 
-**Leather amount:** 23
+**Leather amount:** 10
 
 **Leather type:** Downy hide
 
@@ -9381,19 +9169,19 @@ Scientific name: Sinornithosaurus millenii
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 0.65
+**Max nutrition:** 0.52
 
-**Move speed:** 4.50 c/s
+**Move speed:** 2.50 c/s
 
 **Trainability:** Advanced
 
 **Sex:** Male
 
-**Growth:** 86%
+**Growth:** 7.3%
 
 **Filth rate:** 0.9
 
-**Carrying capacity:** 32
+**Carrying capacity:** 6
 
 **Pack animal:** No
 
@@ -9415,7 +9203,7 @@ Scientific name: Sinornithosaurus millenii
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.12
+**Food consumption:** 0.06
 
 **Diet:** Raw meat, corpses
 
@@ -9425,10 +9213,9 @@ Scientific name: Sinornithosaurus millenii
 
 **Revenge chance on harm:** 50%
 
-**Body size:** 0.43
+**Body size:** 0.09
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -9466,15 +9253,13 @@ Scientific name: Sinornithosaurus millenii
 
 **Wool value per year:** $81
 
-
 ### Combat
 
-**Melee DPS:** 3.49 ( 8.44 x 62% / 1.5 )
+**Melee DPS:** 2.33 ( 5.63 x 62% / 1.5 )
 
-**Melee armor penetration:** 13%
+**Melee armor penetration:** 8.4%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -9553,7 +9338,6 @@ Scientific name: Spinosaurus aegyptiacus
 
 **Swim speed:** 12.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 6 days
@@ -9578,7 +9362,6 @@ Scientific name: Spinosaurus aegyptiacus
 
 **Egg value per year:** $1500
 
-
 ### Combat
 
 **Melee DPS:** 7.05 ( 27 x 62% / 2.38 )
@@ -9598,7 +9381,7 @@ Scientific name: Stegoceras validum
 
 ### Basics
 
-**Market value:** $220
+**Market value:** $230
 
 **Flammability:** 70%
 
@@ -9612,7 +9395,7 @@ Scientific name: Stegoceras validum
 
 **Toxic environment resistance:** 0%
 
-**Move speed:** 3.14 c/s
+**Move speed:** 3.20 c/s
 
 **Trainability:** None
 
@@ -9622,7 +9405,7 @@ Scientific name: Stegoceras validum
 
 **Filth rate:** 9.0
 
-**Carrying capacity:** 74
+**Carrying capacity:** 75
 
 **Pack animal:** No
 
@@ -9638,7 +9421,7 @@ Scientific name: Stegoceras validum
 
 **Minimum comfortable temperature:** -15.0C
 
-**Immunity gain speed:** 100%
+**Immunity gain speed:** 93%
 
 **Life expectancy:** 45
 
@@ -9650,16 +9433,13 @@ Scientific name: Stegoceras validum
 
 **Minimum handling skill:** 2
 
-**Eating speed:** 99%
-
 **Revenge chance on tame fail:** 0%
 
 **Revenge chance on harm:** 5%
 
 **Body size:** 1.00
 
-**Swim speed:** 0.93 c/s
-
+**Swim speed:** 0.95 c/s
 
 ### Animal productivity
 
@@ -9687,10 +9467,9 @@ Scientific name: Stegoceras validum
 
 **Egg value per year:** $1165
 
-
 ### Combat
 
-**Melee DPS:** 2.05 ( 6.88 x 62% / 2.06 )
+**Melee DPS:** 2.07 ( 6.88 x 62% / 2.06 )
 
 **Melee armor penetration:** 10%
 
@@ -9707,13 +9486,13 @@ Scientific name: Stegosaurus stenops
 
 ### Basics
 
-**Market value:** $350
+**Market value:** $465
 
 **Flammability:** 70%
 
-**Meat amount:** 245
+**Meat amount:** 490
 
-**Leather amount:** 70
+**Leather amount:** 140
 
 **Leather type:** Heavy dinosaur hide
 
@@ -9721,19 +9500,19 @@ Scientific name: Stegosaurus stenops
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 2.63
+**Max nutrition:** 3.5
 
-**Move speed:** 4.05 c/s
+**Move speed:** 4.50 c/s
 
 **Trainability:** Intermediate
 
 **Sex:** Male
 
-**Growth:** 42%
+**Growth:** 100%
 
 **Filth rate:** 16.0
 
-**Carrying capacity:** 131
+**Carrying capacity:** 262
 
 **Pack animal:** Yes
 
@@ -9755,7 +9534,7 @@ Scientific name: Stegosaurus stenops
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.72
+**Food consumption:** 0.96
 
 **Diet:** Vegetables, seeds, live plants, live trees, meals, processed foods, liquor, kibble
 
@@ -9765,10 +9544,9 @@ Scientific name: Stegosaurus stenops
 
 **Revenge chance on harm:** 20%
 
-**Body size:** 1.75
+**Body size:** 3.50
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -9796,12 +9574,11 @@ Scientific name: Stegosaurus stenops
 
 **Egg value per year:** $600
 
-
 ### Combat
 
-**Melee DPS:** 4.65 ( 15 x 62% / 2 )
+**Melee DPS:** 6.20 ( 20 x 62% / 2 )
 
-**Melee armor penetration:** 22%
+**Melee armor penetration:** 30%
 
 **Melee dodge chance:** 0%
 
@@ -9816,13 +9593,13 @@ Scientific name: Struthiomimus altus
 
 ### Basics
 
-**Market value:** $340
+**Market value:** $450
 
 **Flammability:** 70%
 
-**Meat amount:** 140
+**Meat amount:** 280
 
-**Leather amount:** 40
+**Leather amount:** 80
 
 **Leather type:** Downy hide
 
@@ -9830,21 +9607,21 @@ Scientific name: Struthiomimus altus
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 1.5
+**Max nutrition:** 2
 
-**Move speed:** 7.20 c/s
+**Move speed:** 8.00 c/s
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
-**Growth:** 99%
+**Growth:** 100%
 
 **Filth rate:** 6.0
 
 **Caravan riding speed:** 170%
 
-**Carrying capacity:** 75
+**Carrying capacity:** 150
 
 **Pack animal:** No
 
@@ -9868,7 +9645,7 @@ Scientific name: Struthiomimus altus
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.54
+**Food consumption:** 0.72
 
 **Diet:** Vegetables, raw meat, corpses, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -9878,10 +9655,9 @@ Scientific name: Struthiomimus altus
 
 **Revenge chance on harm:** 20%
 
-**Body size:** 1.00
+**Body size:** 2.00
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -9921,12 +9697,11 @@ Scientific name: Struthiomimus altus
 
 **Wool value per year:** $65
 
-
 ### Combat
 
-**Melee DPS:** 3.19 ( 6.94 x 62% / 1.35 )
+**Melee DPS:** 4.25 ( 9.25 x 62% / 1.35 )
 
-**Melee armor penetration:** 10%
+**Melee armor penetration:** 14%
 
 **Melee dodge chance:** 0%
 
@@ -9961,7 +9736,7 @@ Scientific name: Stygimoloch spinifer
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -10003,7 +9778,6 @@ Scientific name: Stygimoloch spinifer
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 6 days
@@ -10030,7 +9804,6 @@ Scientific name: Stygimoloch spinifer
 
 **Egg value per year:** $1050
 
-
 ### Combat
 
 **Melee DPS:** 3.34 ( 11.13 x 62% / 2.06 )
@@ -10050,13 +9823,13 @@ Scientific name: Styracosaurus albertensis
 
 ### Basics
 
-**Market value:** $435
+**Market value:** $230
 
 **Flammability:** 70%
 
-**Meat amount:** 280
+**Meat amount:** 56
 
-**Leather amount:** 80
+**Leather amount:** 22
 
 **Leather type:** Heavy dinosaur hide
 
@@ -10064,21 +9837,21 @@ Scientific name: Styracosaurus albertensis
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 3
+**Max nutrition:** 2.4
 
-**Move speed:** 4.50 c/s
+**Move speed:** 2.50 c/s
 
 **Trainability:** Intermediate
 
-**Sex:** Male
+**Sex:** Female
 
-**Growth:** 71%
+**Growth:** 26%
 
 **Filth rate:** 18.0
 
 **Caravan riding speed:** 150%
 
-**Carrying capacity:** 150
+**Carrying capacity:** 30
 
 **Pack animal:** Yes
 
@@ -10100,7 +9873,7 @@ Scientific name: Styracosaurus albertensis
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.9
+**Food consumption:** 0.48
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -10110,10 +9883,9 @@ Scientific name: Styracosaurus albertensis
 
 **Revenge chance on harm:** 35%
 
-**Body size:** 2.00
+**Body size:** 0.40
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -10141,19 +9913,18 @@ Scientific name: Styracosaurus albertensis
 
 **Egg value per year:** $1313
 
-
 ### Combat
 
-**Melee DPS:** 4.43 ( 15.19 x 62% / 2.13 )
+**Melee DPS:** 2.95 ( 10.13 x 62% / 2.13 )
 
-**Melee armor penetration:** 23%
+**Melee armor penetration:** 15%
 
 **Melee dodge chance:** 0%
 
 
 ## Tapejara
 
-![Tapejara](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Pterosaur/Tapejara/TapejaraSitting_east.png "Tapejara")
+![Tapejara](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Pterosaur/Tapejara/TapejaraSitting_east.png "Tapejara")
 
 Unlike most other known pterosaurs, tapejara did not actually eat meat, instead eating fruits, nuts, and seeds. It is well known due to its large rounded crest.
 
@@ -10183,9 +9954,9 @@ Scientific name: Tapejara wellnhoferi
 
 **Trainability:** Intermediate
 
-**Sex:** Female
+**Sex:** Male
 
-**Growth:** 59%
+**Growth:** 56%
 
 **Filth rate:** 1.0
 
@@ -10225,7 +9996,6 @@ Scientific name: Tapejara wellnhoferi
 
 **Swim speed:** 5.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 15 days
@@ -10252,7 +10022,6 @@ Scientific name: Tapejara wellnhoferi
 
 **Egg value per year:** $440
 
-
 ### Combat
 
 **Melee DPS:** 0.44 ( 0.64 x 62% / 0.9 )
@@ -10264,7 +10033,7 @@ Scientific name: Tapejara wellnhoferi
 
 ## Thalassodromeus
 
-![Thalassodromeus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Pterosaur/Thalassodromeus/ThalassodromeusSitting_east.png "Thalassodromeus")
+![Thalassodromeus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Pterosaur/Thalassodromeus/ThalassodromeusSitting_east.png "Thalassodromeus")
 
 .
 
@@ -10272,13 +10041,13 @@ Scientific name: Thalassodromeus sethi
 
 ### Basics
 
-**Market value:** $380
+**Market value:** $950
 
 **Flammability:** 70%
 
-**Meat amount:** 53
+**Meat amount:** 532
 
-**Leather amount:** 22
+**Leather amount:** 152
 
 **Leather type:** Downy hide
 
@@ -10286,21 +10055,21 @@ Scientific name: Thalassodromeus sethi
 
 **Toxic environment resistance:** 0%
 
-**Fly speed:** 10.00 c/s
+**Fly speed:** 20.00 c/s
 
-**Max nutrition:** 2.28
+**Max nutrition:** 3.8
 
-**Move speed:** 1.50 c/s
+**Move speed:** 3.00 c/s
 
 **Trainability:** Advanced
 
 **Sex:** Male
 
-**Growth:** 38%
+**Growth:** 100%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 28
+**Carrying capacity:** 285
 
 **Pack animal:** No
 
@@ -10322,7 +10091,7 @@ Scientific name: Thalassodromeus sethi
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.51
+**Food consumption:** 1.28
 
 **Diet:** Raw meat, corpses, meals, processed foods, kibble
 
@@ -10332,10 +10101,9 @@ Scientific name: Thalassodromeus sethi
 
 **Revenge chance on harm:** 40%
 
-**Body size:** 0.38
+**Body size:** 3.80
 
 **Swim speed:** 1.00 c/s
-
 
 ### Animal productivity
 
@@ -10361,19 +10129,18 @@ Scientific name: Thalassodromeus sethi
 
 **Egg value per year:** $610
 
-
 ### Combat
 
-**Melee DPS:** 2.07 ( 5 x 62% / 1.5 )
+**Melee DPS:** 4.13 ( 10 x 62% / 1.5 )
 
-**Melee armor penetration:** 7.5%
+**Melee armor penetration:** 15%
 
 **Melee dodge chance:** 0%
 
 
 ## Thalattosuchus
 
-![Thalattosuchus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Thalattosuchus/ThalattosuchusA_east.png "Thalattosuchus")
+![Thalattosuchus](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Thalattosuchus/ThalattosuchusA_east.png "Thalattosuchus")
 
 While comparable in size to modern crocodilians, this species instead had a streamlined and finned body suited for the open ocean. Like many other aquatic predators, it had "salt glands" that allowed it to filter out the salt from the water it ingests as well as its salty prey.
 
@@ -10401,7 +10168,7 @@ Scientific Name:Metriorhynchus brevirostris
 
 **Trainability:** None
 
-**Sex:** Male
+**Sex:** Female
 
 **Growth:** 100%
 
@@ -10443,7 +10210,6 @@ Scientific Name:Metriorhynchus brevirostris
 
 **Swim speed:** 7.00 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 7 days
@@ -10468,7 +10234,6 @@ Scientific Name:Metriorhynchus brevirostris
 
 **Egg value per year:** $480
 
-
 ### Combat
 
 **Melee DPS:** 8.42 ( 31.25 x 62% / 2.3 )
@@ -10476,7 +10241,6 @@ Scientific Name:Metriorhynchus brevirostris
 **Melee armor penetration:** 47%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -10535,7 +10299,7 @@ Scientific name: Therizinosaurus cheloniformis
 
 **Minimum comfortable temperature:** -25.0C
 
-**Immunity gain speed:** 100%
+**Immunity gain speed:** 98%
 
 **Life expectancy:** 30
 
@@ -10554,7 +10318,6 @@ Scientific name: Therizinosaurus cheloniformis
 **Body size:** 4.00
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -10582,13 +10345,11 @@ Scientific name: Therizinosaurus cheloniformis
 
 **Egg value per year:** $630
 
-
 ### Apparel
 
 **Armor - Sharp:** 20.0%
 
 **Armor - Blunt:** 12.0%
-
 
 ### Combat
 
@@ -10671,7 +10432,6 @@ Scientific name: Timimus hermani
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 10 days
@@ -10708,7 +10468,6 @@ Scientific name: Timimus hermani
 
 **Wool value per year:** $14
 
-
 ### Combat
 
 **Melee DPS:** 4.23 ( 9.33 x 62% / 1.37 )
@@ -10716,7 +10475,6 @@ Scientific name: Timimus hermani
 **Melee armor penetration:** 14%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -10753,7 +10511,7 @@ Scientific name: Titanoboa cerrejonensis
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
 **Growth:** 100%
 
@@ -10795,7 +10553,6 @@ Scientific name: Titanoboa cerrejonensis
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 5.66 days
@@ -10807,7 +10564,6 @@ Scientific name: Titanoboa cerrejonensis
 **Adult meat amount:** 420
 
 **Meat per day during growth:** 7
-
 
 ### Combat
 
@@ -10828,13 +10584,13 @@ Scientific name: Triceratops horridus
 
 ### Basics
 
-**Market value:** $430
+**Market value:** $230
 
 **Flammability:** 70%
 
-**Meat amount:** 210
+**Meat amount:** 42
 
-**Leather amount:** 60
+**Leather amount:** 19
 
 **Leather type:** Heavy dinosaur hide
 
@@ -10842,19 +10598,19 @@ Scientific name: Triceratops horridus
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 2.25
+**Max nutrition:** 1.8
 
-**Move speed:** 3.60 c/s
+**Move speed:** 2.00 c/s
 
 **Trainability:** Intermediate
 
 **Sex:** Male
 
-**Growth:** 74%
+**Growth:** 20%
 
 **Filth rate:** 16.0
 
-**Carrying capacity:** 112
+**Carrying capacity:** 22
 
 **Pack animal:** Yes
 
@@ -10876,7 +10632,7 @@ Scientific name: Triceratops horridus
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.9
+**Food consumption:** 0.48
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -10886,10 +10642,9 @@ Scientific name: Triceratops horridus
 
 **Revenge chance on harm:** 20%
 
-**Body size:** 1.50
+**Body size:** 0.30
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -10917,19 +10672,18 @@ Scientific name: Triceratops horridus
 
 **Egg value per year:** $840
 
-
 ### Combat
 
-**Melee DPS:** 5.81 ( 18.75 x 62% / 2 )
+**Melee DPS:** 3.88 ( 12.5 x 62% / 2 )
 
-**Melee armor penetration:** 28%
+**Melee armor penetration:** 19%
 
 **Melee dodge chance:** 0%
 
 
 ## Trilobite
 
-![Trilobite](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/Textures/BMT_Prehistoric/Aquatic/Trilobite/TrilobiteA_east.png "Trilobite")
+![Trilobite](https://raw.githubusercontent.com/biomes-team/BiomesPrehistoric/main/1.4FlyingAndAquaticAnimals/Textures/BMT_Prehistoric/Aquatic/Trilobite/TrilobiteA_east.png "Trilobite")
 
 Trilobites were one of the most common arthropods on the planet, with as much if not more variety in diet, habitat, and size than modern crabs. They survived in one form or another from the early Cambrian to the end of the Permian. Because of their wide diversity and an easily fossilized exoskeleton, they left extensive fossil records.
 
@@ -10979,7 +10733,7 @@ Trilobites were one of the most common arthropods on the planet, with as much if
 
 **Minimum comfortable temperature:** -8.0C
 
-**Immunity gain speed:** 99%
+**Immunity gain speed:** 100%
 
 **Life expectancy:** 9
 
@@ -10998,7 +10752,6 @@ Trilobites were one of the most common arthropods on the planet, with as much if
 **Body size:** 0.50
 
 **Swim speed:** 8.00 c/s
-
 
 ### Animal productivity
 
@@ -11026,13 +10779,11 @@ Trilobites were one of the most common arthropods on the planet, with as much if
 
 **Egg value per year:** $1050
 
-
 ### Apparel
 
 **Armor - Sharp:** 45.0%
 
 **Armor - Blunt:** 45.0%
-
 
 ### Combat
 
@@ -11053,13 +10804,13 @@ Scientific name: Troodon formosus
 
 ### Basics
 
-**Market value:** $220
+**Market value:** $165
 
 **Flammability:** 70%
 
-**Meat amount:** 120
+**Meat amount:** 60
 
-**Leather amount:** 36
+**Leather amount:** 23
 
 **Leather type:** Downy hide
 
@@ -11067,19 +10818,19 @@ Scientific name: Troodon formosus
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 0.86
+**Max nutrition:** 0.65
 
-**Move speed:** 5.00 c/s
+**Move speed:** 4.50 c/s
 
 **Trainability:** Advanced
 
-**Sex:** Female
+**Sex:** Male
 
-**Growth:** 100%
+**Growth:** 65%
 
 **Filth rate:** 0.7
 
-**Carrying capacity:** 64
+**Carrying capacity:** 32
 
 **Pack animal:** No
 
@@ -11101,7 +10852,7 @@ Scientific name: Troodon formosus
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.16
+**Food consumption:** 0.12
 
 **Diet:** Raw meat, corpses
 
@@ -11111,10 +10862,9 @@ Scientific name: Troodon formosus
 
 **Revenge chance on harm:** 50%
 
-**Body size:** 0.86
+**Body size:** 0.43
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -11152,15 +10902,13 @@ Scientific name: Troodon formosus
 
 **Wool value per year:** $14
 
-
 ### Combat
 
-**Melee DPS:** 4.13 ( 10 x 62% / 1.5 )
+**Melee DPS:** 3.10 ( 7.5 x 62% / 1.5 )
 
-**Melee armor penetration:** 15%
+**Melee armor penetration:** 11%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -11221,7 +10969,7 @@ Scientific name: Tyrannosaurus Rex
 
 **Minimum comfortable temperature:** -40.0C
 
-**Immunity gain speed:** 100%
+**Immunity gain speed:** 98%
 
 **Life expectancy:** 20
 
@@ -11240,7 +10988,6 @@ Scientific name: Tyrannosaurus Rex
 **Body size:** 5.50
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -11266,13 +11013,11 @@ Scientific name: Tyrannosaurus Rex
 
 **Egg value per year:** $405
 
-
 ### Apparel
 
 **Armor - Sharp:** 30.0%
 
 **Armor - Blunt:** 20.0%
-
 
 ### Combat
 
@@ -11335,7 +11080,7 @@ Scientific name: Utahraptor ostrommaysi
 
 **Minimum comfortable temperature:** 0.0C
 
-**Immunity gain speed:** 95%
+**Immunity gain speed:** 100%
 
 **Life expectancy:** 15
 
@@ -11354,7 +11099,6 @@ Scientific name: Utahraptor ostrommaysi
 **Body size:** 2.00
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -11392,7 +11136,6 @@ Scientific name: Utahraptor ostrommaysi
 
 **Wool value per year:** $25
 
-
 ### Combat
 
 **Melee DPS:** 4.37 ( 11.17 x 62% / 1.58 )
@@ -11400,7 +11143,6 @@ Scientific name: Utahraptor ostrommaysi
 **Melee armor penetration:** 17%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -11417,13 +11159,13 @@ Scientific name: Velociraptor mongoliensis
 
 ### Basics
 
-**Market value:** $340
+**Market value:** $450
 
 **Flammability:** 70%
 
-**Meat amount:** 46
+**Meat amount:** 91
 
-**Leather amount:** 20
+**Leather amount:** 30
 
 **Leather type:** Downy hide
 
@@ -11431,19 +11173,19 @@ Scientific name: Velociraptor mongoliensis
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 0.49
+**Max nutrition:** 0.65
 
-**Move speed:** 5.40 c/s
+**Move speed:** 6.00 c/s
 
 **Trainability:** Advanced
 
 **Sex:** Female
 
-**Growth:** 68%
+**Growth:** 100%
 
 **Filth rate:** 2.0
 
-**Carrying capacity:** 24
+**Carrying capacity:** 49
 
 **Pack animal:** No
 
@@ -11465,7 +11207,7 @@ Scientific name: Velociraptor mongoliensis
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.36
+**Food consumption:** 0.48
 
 **Diet:** Raw meat, corpses
 
@@ -11475,10 +11217,9 @@ Scientific name: Velociraptor mongoliensis
 
 **Revenge chance on harm:** 60%
 
-**Body size:** 0.33
+**Body size:** 0.65
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -11516,15 +11257,13 @@ Scientific name: Velociraptor mongoliensis
 
 **Wool value per year:** $14
 
-
 ### Combat
 
-**Melee DPS:** 3.12 ( 7.88 x 62% / 1.56 )
+**Melee DPS:** 4.17 ( 10.5 x 62% / 1.56 )
 
-**Melee armor penetration:** 12%
+**Melee armor penetration:** 16%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -11603,7 +11342,6 @@ Scientific name: Wannanosaurus yansiensis
 
 **Swim speed:** 0.95 c/s
 
-
 ### Animal productivity
 
 **Gestation time:** 5 days
@@ -11630,7 +11368,6 @@ Scientific name: Wannanosaurus yansiensis
 
 **Egg value per year:** $2520
 
-
 ### Combat
 
 **Melee DPS:** 2.58 ( 8.5 x 62% / 2.04 )
@@ -11648,13 +11385,13 @@ Wuerhosaurus is a large herbivorous dinosaur that lives in warm, dry climates. T
 
 ### Basics
 
-**Market value:** $485
+**Market value:** $194
 
 **Flammability:** 70%
 
-**Meat amount:** 350
+**Meat amount:** 36
 
-**Leather amount:** 100
+**Leather amount:** 18
 
 **Leather type:** Medium dinosaur hide
 
@@ -11662,21 +11399,21 @@ Wuerhosaurus is a large herbivorous dinosaur that lives in warm, dry climates. T
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 2.5
+**Max nutrition:** 1.5
 
-**Move speed:** 5.10 c/s
+**Move speed:** 2.55 c/s
 
 **Trainability:** Intermediate
 
-**Sex:** Male
+**Sex:** Female
 
-**Growth:** 100%
+**Growth:** 28%
 
 **Filth rate:** 8.0
 
 **Caravan riding speed:** 160%
 
-**Carrying capacity:** 188
+**Carrying capacity:** 19
 
 **Pack animal:** No
 
@@ -11698,7 +11435,7 @@ Wuerhosaurus is a large herbivorous dinosaur that lives in warm, dry climates. T
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.96
+**Food consumption:** 0.38
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
@@ -11708,10 +11445,9 @@ Wuerhosaurus is a large herbivorous dinosaur that lives in warm, dry climates. T
 
 **Revenge chance on harm:** 20%
 
-**Body size:** 2.50
+**Body size:** 0.25
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -11739,12 +11475,11 @@ Wuerhosaurus is a large herbivorous dinosaur that lives in warm, dry climates. T
 
 **Egg value per year:** $600
 
-
 ### Combat
 
-**Melee DPS:** 6.20 ( 20 x 62% / 2 )
+**Melee DPS:** 3.10 ( 10 x 62% / 2 )
 
-**Melee armor penetration:** 30%
+**Melee armor penetration:** 15%
 
 **Melee dodge chance:** 0%
 
@@ -11759,13 +11494,13 @@ Scientific name: Yinlong downsi
 
 ### Basics
 
-**Market value:** $75
+**Market value:** $89
 
 **Flammability:** 70%
 
-**Meat amount:** 42
+**Meat amount:** 84
 
-**Leather amount:** 19
+**Leather amount:** 28
 
 **Leather type:** Light dinosaur hide
 
@@ -11773,19 +11508,19 @@ Scientific name: Yinlong downsi
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 0.45
+**Max nutrition:** 0.6
 
-**Move speed:** 4.73 c/s
+**Move speed:** 5.04 c/s
 
 **Trainability:** None
 
-**Sex:** Female
+**Sex:** Male
 
-**Growth:** 77%
+**Growth:** 100%
 
 **Filth rate:** 1.0
 
-**Carrying capacity:** 22
+**Carrying capacity:** 44
 
 **Pack animal:** No
 
@@ -11807,20 +11542,21 @@ Scientific name: Yinlong downsi
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 1.08
+**Food consumption:** 1.44
 
 **Diet:** Vegetables, seeds, live plants, meals, processed foods, liquor, kibble
 
 **Minimum handling skill:** 1
 
+**Eating speed:** 98%
+
 **Revenge chance on tame fail:** 8%
 
 **Revenge chance on harm:** 15%
 
-**Body size:** 0.30
+**Body size:** 0.60
 
-**Swim speed:** 0.95 c/s
-
+**Swim speed:** 0.91 c/s
 
 ### Animal productivity
 
@@ -11848,15 +11584,13 @@ Scientific name: Yinlong downsi
 
 **Egg value per year:** $3500
 
-
 ### Combat
 
-**Melee DPS:** 1.66 ( 6.38 x 62% / 2.38 )
+**Melee DPS:** 2.19 ( 8.5 x 61% / 2.38 )
 
-**Melee armor penetration:** 9.6%
+**Melee armor penetration:** 13%
 
 **Melee dodge chance:** 0%
-
 
 ### Social
 
@@ -11873,13 +11607,13 @@ Scientific name: Yutyrannus huali
 
 ### Basics
 
-**Market value:** $800
+**Market value:** $2000
 
 **Flammability:** 70%
 
-**Meat amount:** 64
+**Meat amount:** 644
 
-**Leather amount:** 24
+**Leather amount:** 184
 
 **Leather type:** Downy hide
 
@@ -11887,19 +11621,19 @@ Scientific name: Yutyrannus huali
 
 **Toxic environment resistance:** 0%
 
-**Max nutrition:** 2.76
+**Max nutrition:** 4.6
 
-**Move speed:** 2.75 c/s
+**Move speed:** 5.50 c/s
 
 **Trainability:** Intermediate
 
 **Sex:** Male
 
-**Growth:** 49%
+**Growth:** 100%
 
 **Filth rate:** 17.0
 
-**Carrying capacity:** 34
+**Carrying capacity:** 345
 
 **Pack animal:** No
 
@@ -11921,7 +11655,7 @@ Scientific name: Yutyrannus huali
 
 **Pain shock threshold:** 80%
 
-**Food consumption:** 0.32
+**Food consumption:** 0.8
 
 **Diet:** Raw meat, corpses, animal products, meals, processed foods, kibble
 
@@ -11931,10 +11665,9 @@ Scientific name: Yutyrannus huali
 
 **Revenge chance on harm:** 70%
 
-**Body size:** 0.46
+**Body size:** 4.60
 
 **Swim speed:** 0.95 c/s
-
 
 ### Animal productivity
 
@@ -11972,18 +11705,16 @@ Scientific name: Yutyrannus huali
 
 **Wool value per year:** $405
 
-
 ### Apparel
 
 **Armor - Sharp:** 25.0%
 
 **Armor - Blunt:** 15.0%
 
-
 ### Combat
 
-**Melee DPS:** 8.68 ( 14 x 62% / 1 )
+**Melee DPS:** 17.36 ( 28 x 62% / 1 )
 
-**Melee armor penetration:** 21%
+**Melee armor penetration:** 42%
 
 **Melee dodge chance:** 0%
